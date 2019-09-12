@@ -65,7 +65,7 @@ La **prioridad** en la asignación de las plazas se hará según este orden:
 
 ### Bio 
 
-Profesor ayudante en la ETSI de telecomunicación de la URJC. Apasionado de la robótica y el conocimiento libre, campos en los que es conocido como Obijuan. Juan, es Ingeniero de Telecomunicaciones y Doctor en robótica. Es un “Maker” por vocación, impulsor de las comunidades Clone Wars, la comunidad de referencia de los makers españoles, y FPGAwars, para el uso y difusión de las FPGAs Libres. Es un firme defensor del movimiento de software libre y de los nuevos ecosistemas que están apareciendo: el hardware libre y la cultura libre. Su convicción es que compartir es la clave para avanzar. En 2017 recibió el premio O'Reilly Open Source Award, que se concede a personas que hayan destacado por su dedicación, innovación, liderazgo y contribución al software libre
+Profesor ayudante en la ETSI de telecomunicación de la URJC. Apasionado de la robótica y el conocimiento libre, campos en los que es conocido como Obijuan. Juan, es Ingeniero de Telecomunicaciones y Doctor en robótica. Es un “Maker” por vocación, impulsor de las comunidades Clone Wars, la comunidad de referencia de los makers españoles, y FPGAwars, para la difusión y uso de las FPGAs Libres. Es un firme defensor del movimiento de software libre y de los nuevos ecosistemas que están apareciendo: el hardware libre y la cultura libre. Su convicción es que compartir es la clave para avanzar. En 2017 recibió el premio O'Reilly Open Source Award, que se concede a personas que hayan destacado por su dedicación, innovación, liderazgo y contribución al software libre
 
 
 
