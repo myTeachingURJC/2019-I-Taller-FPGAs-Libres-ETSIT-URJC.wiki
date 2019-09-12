@@ -36,6 +36,12 @@ Habrá **una sesión por semana**, por lo que el taller durará **4 semanas** (a
 
 Es un taller reducido, para que podamos "frikear" relajadamente :-)
 
+La **prioridad** en la asignación de las plazas se hará según este orden:
+
+1. Miembros de la asociación RoboTech-URJC
+2. Estudiantes de la URJC
+3. Resto de personas (de dentro o fuera de la universidad)
+
 ### Material necesario
 
 #### Nosotros te lo damos
