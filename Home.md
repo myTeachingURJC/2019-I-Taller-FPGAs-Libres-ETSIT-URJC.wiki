@@ -61,6 +61,12 @@ La **prioridad** en la asignación de las plazas se hará según este orden:
 
 ![](https://github.com/myTeachingURJC/2019-I-Taller-FPGAs-Libres-ETSIT-URJC/raw/master/wiki/Portada/obijuan-o-reilly-open-source-award.jpg)
 
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+
+
+
+
 ## Motivación
 
 La **electrónica digital** siempre me ha gustado mucho. Es como un puzzle, en el que conectas **elementos lógicos** para **resolver un problema**. A pesar de basarse en unos principios simples y fáciles de entender por cualquier persona, la electrónica digital es poco accesible para el público no técnico. **¿Sería posible que los niños y los no electrónicos pudiesen diseñar circuitos digitales?**
@@ -73,7 +79,20 @@ Los circuitos se pueden hacer ahora de manera **incremental**: Primero se coloca
 
 Y esa es la razón por la que nos gusta organizar este tipo de talleres: para probar estas ideas, desarrollar otras nuevas, enseñar la electrónica digital de otra manera, encontrar bugs en las herramienas, aprender y por supuesto, divertirnos :-)
 
- 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos y agradecimientos
+
+TODO
+
+# Enlaces
+
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
 
 
