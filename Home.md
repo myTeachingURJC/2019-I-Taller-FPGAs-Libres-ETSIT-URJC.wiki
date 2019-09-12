@@ -23,12 +23,12 @@ El taller está dividido en **3 sesiones** de **2h**, más una **sesión 0 espec
 
 Habrá **una sesión por semana**, por lo que el taller durará **4 semanas** (aunque la sesión 0 será sólo de puesta en marcha)
 
-| Sesión | Fecha | Hora   | Lugar       | Descripción |
-|--------|-------|--------|-------------|-------------|
-|  0     | 03-oct| 16h-18h| Lab. L3.105 |  Entrega de material. Instalación. Puesta a punto |
-|  1     | 10-oct| 16h-18h| Lab. L3.105 | Sesión normal |
-|  2     | 17-oct| 16h-18h| Lab. L3.105 | Sesión normal |
-|  3     | 24-oct| 16h-18h| Lab. L3.105 | Sesión normal |
+| Sesión | Fecha      | Hora   | Lugar       | Descripción |
+|--------|------------|--------|-------------|-------------|
+|  0     | 03-oct-2019| 16h-18h| Lab. L3.105 |  Entrega de material. Instalación. Puesta a punto |
+|  1     | 10-oct-2019| 16h-18h| Lab. L3.105 | Sesión normal |
+|  2     | 17-oct-2019| 16h-18h| Lab. L3.105 | Sesión normal |
+|  3     | 24-oct-2019| 16h-18h| Lab. L3.105 | Sesión normal |
 
 ### Fechas y horario
 
