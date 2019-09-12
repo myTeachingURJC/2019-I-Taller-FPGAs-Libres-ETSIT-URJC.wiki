@@ -11,7 +11,7 @@ Usaremos la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) y e
 ### Organizadores
 
 * [Oficina de Conocimiento y Cultura Libres (OfiLibre) de la URJC](https://www.urjc.es/estudiar-en-la-urjc/vida-universitaria/3960-oficina-de-conocimiento-y-cultura-libres-ofilibre)
-* [RoboTech-URJC](https://github.com/RoboTech-URJC)
+* [RoboTech-URJC](https://robotech.etsit.urjc.es/)
 
 ### Lugar
 
