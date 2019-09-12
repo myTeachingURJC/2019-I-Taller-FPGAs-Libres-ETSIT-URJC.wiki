@@ -94,8 +94,6 @@ Los circuitos se pueden hacer ahora de manera **incremental**: Primero se coloca
 
 Y esa es la razón por la que nos gusta organizar este tipo de talleres: para probar estas ideas, desarrollar otras nuevas, enseñar la electrónica digital de otra manera, encontrar bugs en las herramienas, equivocarnos, aprender y por supuesto, divertirnos :-)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
-
 # Licencia
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
@@ -109,6 +107,6 @@ TODO
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
-
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 
