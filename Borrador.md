@@ -8,6 +8,6 @@ Comenzado este repo
 
 Tareas pendientes:
 
-- [ ] Hablar con Jonathan de Robotech para fijar el lugar y los horarios
-- [ ] Reunión con Jesús
-
+- [x] Hablar con Jonathan de Robotech para fijar el lugar y los horarios
+- [x] Reunión con Jesús
+- [ ] Reserva de los laboratorios
