@@ -15,7 +15,7 @@ Usaremos la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) y e
 
 ### Lugar
 
-El taller se impartirá en el Laboratorio **L3.105** situado en el Edificio Laboratorios-III de la [Escuela Técnica Superior de Ingeniería de las Telecomunicaciones](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones), [Campus de Fuenlabrada](https://www.urjc.es/universidad/campus/campus-de-fuenlabrada). URJC
+El taller se impartirá en el Laboratorio **L3.105** situado en el Edificio Laboratorios-III de la [Escuela Técnica Superior de Ingeniería de las Telecomunicaciones](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones), Campus de Fuenlabrada. URJC
 
 ### Calendario
 
