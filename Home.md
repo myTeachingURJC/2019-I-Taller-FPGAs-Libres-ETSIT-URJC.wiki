@@ -18,8 +18,18 @@ El taller está dividido en **3 sessiones** de **2h**, más una **sesión 0 espe
 
 ### Material necesario
 
-* Placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki): Nosotros te la prestamos y te la podrás llevas a casa tras cada sesión. Se devuelve al finalizar el taller
-* **Ordenador portátil**: Deberás traer tu portáil, con el sistema operativo que normalmente uses: GNU/Linux, Mac ó Windows. Yo haré todas las demos desde Ubuntu 18.04. En la sesión 0 se entregarán las placas e instalaremos de forma personalizada Icestudio, para asegurarnos que el sistema está funcionando y listo para comenzar en la siguiente sesión
+#### Nosotros te lo damos
+
+* Placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki): Te la podrás llevas a casa tras cada sesión. Se devuelve al finalizar el taller
+
+* Algunos sensores y servos por determinar 
+
+#### Deberás traer
+* **Ordenador portátil**: con el sistema operativo que normalmente uses: GNU/Linux, Mac ó Windows. Yo haré todas las demos desde Ubuntu 18.04. En la sesión 0 se entregarán las placas e instalaremos de forma personalizada Icestudio, para asegurarnos que el sistema está funcionando y listo para comenzar en la siguiente sesión
+
+* Cable USB-microUSB: Es el mismo cable que usas para conectar tu móvil al ordenador. Lo usaremos para conectar tu portátil con la placa Icezum Alhambra, y cargar los circuitos 
+
+* (Opcional): Si tienes protoboard, cables, sensores, zumbadores y servos será genial que los traigas :-)
 
 ## Motivación
 
