@@ -57,6 +57,10 @@ La **prioridad** en la asignación de las plazas se hará según este orden:
 
 * (Opcional): Si tienes protoboard, cables, sensores, zumbadores y servos será genial que los traigas :-)
 
+## Instructor
+
+![](https://github.com/myTeachingURJC/2019-I-Taller-FPGAs-Libres-ETSIT-URJC/raw/master/wiki/Portada/obijuan-o-reilly-open-source-award.jpg)
+
 ## Motivación
 
 La **electrónica digital** siempre me ha gustado mucho. Es como un puzzle, en el que conectas **elementos lógicos** para **resolver un problema**. A pesar de basarse en unos principios simples y fáciles de entender por cualquier persona, la electrónica digital es poco accesible para el público no técnico. **¿Sería posible que los niños y los no electrónicos pudiesen diseñar circuitos digitales?**
