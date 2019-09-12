@@ -30,8 +30,6 @@ Habrá **una sesión por semana**, por lo que el taller durará **4 semanas** (a
 |  2     | 17-oct| 16h-18h| Lab. L3.105 | Sesión normal |
 |  3     | 24-oct| 16h-18h| Lab. L3.105 | Sesión normal |
 
-* Sesión 0: Puesta en marcha
-
 ### Fechas y horario
 
 (Por definir)
