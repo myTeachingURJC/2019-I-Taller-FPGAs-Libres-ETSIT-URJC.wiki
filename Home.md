@@ -2,6 +2,9 @@
 
 ![](https://github.com/myTeachingURJC/2019-I-Taller-FPGAs-Libres-ETSIT-URJC/raw/master/wiki/Portada/portada-02.png)
 
+### Cotenido
+
+
 ### Descripción
 
 En este taller aprenderemos a "pensar en hardware", construyendo desde el primer momento **circuitos digitales** que sintetizaremos en **FPGAs Libres**. Aprenderemos electrónica digital, pero de una forma diferente, que podríamos bautizar como **Electrónica Digital Intuitiva**. Cada **elemento lógico** lo aprenderemos desde la **práctica**: observando su funcionamiento y tocando aquí y allá para ver qué sucede. Ganaremos intuición sobre cómo organizar estos elementos lógicos para resolver retos. No son necesarios conocimientos previos de electrónica digital. Sólo se necesitan ganas de aprender cosas nuevas :-)
