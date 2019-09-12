@@ -1,4 +1,4 @@
-## I Taller de FPGAs Libres en la ETSI-URJC
+## I Taller de FPGAs Libres en la ETSIT-URJC
 
 ![](https://github.com/myTeachingURJC/2019-I-Taller-FPGAs-Libres-ETSIT-URJC/raw/master/wiki/Portada/portada-02.png)
 
