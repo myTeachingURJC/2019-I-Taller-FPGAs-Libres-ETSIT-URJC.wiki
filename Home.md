@@ -44,7 +44,7 @@ Es un taller reducido, para que podamos "frikear" relajadamente :-)
 #### Deberás traer
 * **Ordenador portátil**: con el sistema operativo que normalmente uses: GNU/Linux, Mac ó Windows. Yo haré todas las demos desde Ubuntu 18.04. En la sesión 0 se entregarán las placas e instalaremos de forma personalizada Icestudio, para asegurarnos que el sistema está funcionando y listo para comenzar en la siguiente sesión
 
-* Cable USB-microUSB: Es el mismo cable que usas para conectar tu móvil al ordenador. Lo usaremos para conectar tu portátil con la placa Icezum Alhambra, y cargar los circuitos 
+* **Cable USB-microUSB**: Es el mismo cable que usas para conectar tu móvil al ordenador. Lo usaremos para conectar tu portátil con la placa Icezum Alhambra, y cargar los circuitos 
 
 * (Opcional): Si tienes protoboard, cables, sensores, zumbadores y servos será genial que los traigas :-)
 
