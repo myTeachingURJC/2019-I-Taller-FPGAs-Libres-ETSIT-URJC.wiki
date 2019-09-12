@@ -13,6 +13,7 @@
 * [Instructor](#Instructor)
 * [Motivación](#motivaci%C3%B3n)
 * [Licencia](#licencia)
+* [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
 * [Enlaces](#enlaces)
 
 
