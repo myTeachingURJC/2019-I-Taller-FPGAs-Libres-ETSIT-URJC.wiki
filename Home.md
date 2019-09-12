@@ -26,7 +26,7 @@ Usaremos la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) y e
 ### Organizadores
 
 * [Oficina de Conocimiento y Cultura Libres (OfiLibre) de la URJC](https://www.urjc.es/estudiar-en-la-urjc/vida-universitaria/3960-oficina-de-conocimiento-y-cultura-libres-ofilibre)
-* [RoboTech-URJC](https://robotech.etsit.urjc.es/)
+* [RoboTech-URJC](https://robotech.etsit.urjc.es/). Asociación de Tecnología de la URJC
 
 ### Lugar
 
@@ -100,7 +100,8 @@ Y esa es la razón por la que nos gusta organizar este tipo de talleres: para pr
 
 # Créditos y agradecimientos
 
-TODO
+* A **Jesús González Barahona**, de la OfiLibre, por su ayuda en la organización. ¡Muchas gracias!
+* A **Jonathan Ginés**, de RoboTech-URJC, por su ayuda en la organización. ¡Muchas gracias!
 
 # Enlaces
 
