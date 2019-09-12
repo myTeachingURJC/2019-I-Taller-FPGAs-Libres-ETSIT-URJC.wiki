@@ -30,14 +30,6 @@ Habrá **una sesión por semana**, por lo que el taller durará **4 semanas** (a
 |  2     | 17-oct-2019| 16h-18h| Lab. L3.105 | Sesión 2 |
 |  3     | 24-oct-2019| 16h-18h| Lab. L3.105 | Sesión 3 |
 
-### Fechas y horario
-
-(Por definir)
-
-### Lugar
-
-(por definir)
-
 ### Plazas
 
 * Plazas disponibles: 10
