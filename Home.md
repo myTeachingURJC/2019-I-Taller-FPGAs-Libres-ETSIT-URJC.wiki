@@ -9,7 +9,7 @@
 * [Lugar](#Lugar)
 * [Plazas](#Plazas)
 * [Calendario](#Calendario)
-* [Material necesario]()
+* [Material necesario](#material-necesario)
 * [Instructor](#Instructor)
 TODO
 * [Licencia](#licencia)
