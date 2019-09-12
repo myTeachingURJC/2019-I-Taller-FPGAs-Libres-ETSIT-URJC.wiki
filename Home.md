@@ -2,7 +2,7 @@
 
 ![](https://github.com/myTeachingURJC/2019-I-Taller-FPGAs-Libres-ETSIT-URJC/raw/master/wiki/Portada/portada-02.png)
 
-### Cotenido
+### Índice
 
 * [Descripción](#descripci%C3%B3n)
 * [Organizadores](#Organizadores)
