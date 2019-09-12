@@ -12,7 +12,7 @@ Usaremos la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) y e
 
 El taller está dividido en **3 sesiones** de **2h**, más una **sesión 0 especial** para instalar las herramietas, entregar las placas y dejarlo todo listo. La idea es comenzar a tope en la sesión 1, con todas las incidencias ya resultas
 
-Habrá una sesión por semana, por lo que el taller durará 3 semanas (más la semana previa para la instalación)
+Habrá **una sesión por semana**, por lo que el taller durará 3 semanas (más la semana previa para la instalación)
 
 ### Fechas y horario
 
