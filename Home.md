@@ -25,9 +25,9 @@ La **electrónica digital** siempre me ha gustado mucho. Es como un puzzle, en e
 
 Todavía no tenemos la respuesta, pero gracias a las **FPGAs Libres** podemos crear **herramientas de diseño nuevas**, encaminadas a hacer las electróninca digital mucho más divertida y accesible. Esa es la razón por la que estamos desarrollando Icestudio
 
-Con estas nuevas herramientas el **flujo de trabajo** es ahora **muy dinámico**: haces un circuito y en segundos lo tienes funcionando en la FPGA. Modificas una pequeña parte y vuelves a sintetizar. Todo muy rápido. Es similar al desarrollo del software, ¡pero estamos haciendo hardware real!
+Con estas nuevas herramientas el **flujo de trabajo** es ahora **muy dinámico**: haces un circuito y en segundos lo tienes funcionando en la FPGA. Modificas una pequeña parte y vuelves a sintetizar. Todo muy rápido. Es similar al desarrollo del software, pero **¡estamos haciendo hardware real!**
 
-Los circuitos se pueden hacer ahora de manera **incremental**: Primero se colocan unos pocos componentes y se prueba el circuito. Luego se le añade algo nuevo. Se prueba. Y así sucesivamente hasta completar el diseño de nuestro circuito. Ganaremos intuición sobre cómo diseñar. Sobre cómo resolver problemas pensando en circuitos lógicos
+Los circuitos se pueden hacer ahora de manera **incremental**: Primero se colocan unos pocos componentes y se prueba el circuito. Luego se le añade algo nuevo. Se prueba. Y así sucesivamente hasta completar el diseño de nuestro circuito. Ganaremos **intuición** sobre cómo diseñar. Sobre **cómo resolver problemas** pensando en **circuitos lógicos**
 
 Y esa es la razón por la que nos gusta organizar este tipo de talleres: para probar estas ideas, desarrollar otras nuevas, enseñar la electrónica digital de otra manera, encontrar bugs en las herramienas, aprender y por supuesto, divertirnos :-)
 
