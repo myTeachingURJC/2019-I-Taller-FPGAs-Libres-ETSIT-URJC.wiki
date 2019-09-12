@@ -4,6 +4,8 @@
 
 ### Cotenido
 
+* [Descripción](#descripci%C3%B3n)
+* [Organizadores](#Organizadores)
 
 ### Descripción
 
