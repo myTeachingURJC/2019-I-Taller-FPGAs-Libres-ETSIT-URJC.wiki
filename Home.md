@@ -15,7 +15,7 @@ Usaremos la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) y e
 
 ### Lugar
 
-El taller se impartirá en el Laboratorio **L3.105** situado en el Edificio Laboratorios-III. [Campus de Fuenlabrada](https://www.urjc.es/universidad/campus/campus-de-fuenlabrada)
+El taller se impartirá en el Laboratorio **L3.105** situado en el Edificio Laboratorios-III. [Campus de Fuenlabrada](https://www.urjc.es/universidad/campus/campus-de-fuenlabrada). Es
 
 ### Calendario
 
