@@ -13,11 +13,24 @@ Usaremos la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) y e
 * [Oficina de Conocimiento y Cultura Libres (OfiLibre) de la URJC](https://www.urjc.es/estudiar-en-la-urjc/vida-universitaria/3960-oficina-de-conocimiento-y-cultura-libres-ofilibre)
 * [RoboTech-URJC](https://github.com/RoboTech-URJC)
 
-### Duración
+### Lugar
+
+El taller se impartirá en el Laboratorio **L3.105** situado en el Edificio Laboratorios-III. [Campus de Fuenlabrada](https://www.urjc.es/universidad/campus/campus-de-fuenlabrada)
+
+### Calendario
 
 El taller está dividido en **3 sesiones** de **2h**, más una **sesión 0 especial** para instalar las herramietas, entregar las placas y dejarlo todo listo. La idea es comenzar a tope en la sesión 1, con todas las incidencias ya resultas
 
-Habrá **una sesión por semana**, por lo que el taller durará 3 semanas (más la semana previa para la instalación)
+Habrá **una sesión por semana**, por lo que el taller durará **4 semanas** (aunque la sesión 0 será sólo de puesta en marcha)
+
+| Sesión | Fecha | Hora   | Lugar       | Descripción |
+|--------|-------|--------|-------------|-------------|
+|  0     | 03-oct| 16h-18h| Lab. L3.105 |  Entrega de material. Instalación. Puesta a punto |
+|  1     | 10-oct| 16h-18h| Lab. L3.105 | Sesión normal |
+|  2     | 17-oct| 16h-18h| Lab. L3.105 | Sesión normal |
+|  3     | 24-oct| 16h-18h| Lab. L3.105 | Sesión normal |
+
+* Sesión 0: Puesta en marcha
 
 ### Fechas y horario
 
