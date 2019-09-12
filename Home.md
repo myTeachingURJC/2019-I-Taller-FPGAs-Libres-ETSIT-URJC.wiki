@@ -29,7 +29,9 @@ Habrá **una sesión por semana**, por lo que el taller durará 3 semanas (más 
 
 ### Plazas
 
-* Plazas disponibles: 10. Es un taller reducido, para que podamos "frikear" relajadamente :-)
+* Plazas disponibles: 10
+
+Es un taller reducido, para que podamos "frikear" relajadamente :-)
 
 ### Material necesario
 
