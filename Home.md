@@ -30,7 +30,7 @@ Usaremos la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) y e
 
 ### Lugar
 
-El taller se impartirá en el Laboratorio **L3.105** situado en el Edificio Laboratorios-III de la [Escuela Técnica Superior de Ingeniería de las Telecomunicaciones](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones), Campus de Fuenlabrada. URJC
+El taller se impartirá en el Laboratorio **L3.104** situado en el Edificio Laboratorios-III de la [Escuela Técnica Superior de Ingeniería de las Telecomunicaciones](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones), Campus de Fuenlabrada. URJC
 
 ### Calendario
 
@@ -40,10 +40,10 @@ Habrá **una sesión por semana**, por lo que el taller durará **4 semanas** (a
 
 | Sesión | Fecha      | Hora   | Lugar       | Descripción |
 |--------|------------|--------|-------------|-------------|
-|  0     | 03-oct-2019| 16h-18h| Lab. L3.105 |  Entrega de material. Instalación. Puesta a punto |
-|  1     | 10-oct-2019| 16h-18h| Lab. L3.105 | Sesión 1 |
-|  2     | 17-oct-2019| 16h-18h| Lab. L3.105 | Sesión 2 |
-|  3     | 24-oct-2019| 16h-18h| Lab. L3.105 | Sesión 3 |
+|  0     | 03-oct-2019| 16h-18h| Lab. L3.104 |  Entrega de material. Instalación. Puesta a punto |
+|  1     | 10-oct-2019| 16h-18h| Lab. L3.104 | Sesión 1 |
+|  2     | 17-oct-2019| 16h-18h| Lab. L3.104 | Sesión 2 |
+|  3     | 24-oct-2019| 16h-18h| Lab. L3.104 | Sesión 3 |
 
 ### Plazas
 
