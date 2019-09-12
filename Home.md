@@ -8,7 +8,12 @@ En este taller aprenderemos a "pensar en hardware", construyendo desde el primer
 
 Usaremos la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) y el software [Icestudio](https://icestudio.io/). Ambos son Hardware y Software Libres respectivamente
 
-### Organización
+### Organizadores
+
+* [Oficina de Conocimiento y Cultura Libres (OfiLibre)](https://www.urjc.es/estudiar-en-la-urjc/vida-universitaria/3960-oficina-de-conocimiento-y-cultura-libres-ofilibre)
+* []()
+
+### Duración
 
 El taller está dividido en **3 sesiones** de **2h**, más una **sesión 0 especial** para instalar las herramietas, entregar las placas y dejarlo todo listo. La idea es comenzar a tope en la sesión 1, con todas las incidencias ya resultas
 
