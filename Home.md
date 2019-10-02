@@ -28,6 +28,10 @@ Usaremos la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) y e
 * [Oficina de Conocimiento y Cultura Libres (OfiLibre) de la URJC](https://www.urjc.es/estudiar-en-la-urjc/vida-universitaria/3960-oficina-de-conocimiento-y-cultura-libres-ofilibre)
 * [RoboTech-URJC](https://robotech.etsit.urjc.es/). Asociación de Tecnología de la URJC
 
+### Inscripción
+
+* [Apúntate en este enlace](http://eventos.urjc.es/40588/detail/i-taller-de-fpgas-libres-en-la-etsit-urjc.html) (En el botón de registrarse de la parte derecha)
+
 ### Lugar
 
 El taller se impartirá en el Laboratorio **L3.104** situado en el Edificio Laboratorios-III de la [Escuela Técnica Superior de Ingeniería de las Telecomunicaciones](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones), Campus de Fuenlabrada. URJC
