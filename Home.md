@@ -6,6 +6,7 @@
 
 * [Descripción](#descripci%C3%B3n)
 * [Organizadores](#Organizadores)
+* [Inscripción](#inscripci%C3%B3n)
 * [Lugar](#Lugar)
 * [Plazas](#Plazas)
 * [Calendario](#Calendario)
