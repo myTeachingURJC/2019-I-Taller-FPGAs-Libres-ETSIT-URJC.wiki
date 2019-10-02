@@ -40,10 +40,10 @@ Habrá **una sesión por semana**, por lo que el taller durará **4 semanas** (a
 
 | Sesión | Fecha      | Hora   | Lugar       | Descripción |
 |--------|------------|--------|-------------|-------------|
-|  0     | 03-oct-2019| 16h-18h| Lab. L3.104 |  Entrega de material. Instalación. Puesta a punto |
-|  1     | 10-oct-2019| 16h-18h| Lab. L3.104 | Sesión 1 |
-|  2     | 17-oct-2019| 16h-18h| Lab. L3.104 | Sesión 2 |
-|  3     | 24-oct-2019| 16h-18h| Lab. L3.104 | Sesión 3 |
+|  0     | 10-oct-2019| 16h-18h| Lab. L3.104 |  Entrega de material. Instalación. Puesta a punto |
+|  1     | 17-oct-2019| 16h-18h| Lab. L3.104 | Sesión 1 |
+|  2     | 24-oct-2019| 16h-18h| Lab. L3.104 | Sesión 2 |
+|  3     | 31-oct-2019| 16h-18h| Lab. L3.104 | Sesión 3 |
 
 ### Plazas
 
