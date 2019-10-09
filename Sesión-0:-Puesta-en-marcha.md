@@ -46,7 +46,7 @@ La **versión** que vamos a instalar es la **última**, que al día de hoy (mié
 
 * **Script communicator**. Terminal para comunicaciones serie. Instrucciones de instalación: [Tutorial 30: Puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie#instalaci%C3%B3n-del-scriptcommunicator)
 
-* Colección Jedi: TODO
+* [Colección Jedi](https://github.com/FPGAwars/Collection-Jedi). Colección de componente para Icetudio. Instalaremos la versión de Development, que contiene lo último subido al github (Durante el taller seguramente habrá que actualizarla)
 
 ## Tests de validación
 
