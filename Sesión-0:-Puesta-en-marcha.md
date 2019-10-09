@@ -24,7 +24,7 @@ La **versión** que vamos a instalar es la **última**, que al día de hoy (mié
 
 * **Seguir las instrucciones** del [Tutorial 2: Poniendo en marcha Icestudio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!). Pero teniendo en cuanta que... ¡en ese tutorial se usaba icestudio 0.3.1!! (Y ya vamos por el 0.5-nightly). Muchos pantallazos son diferentes. Sigue las instrucciones a partir del **Paso 2**
 
-* Como cada uno tiene su propio ordenador, a cada uno le saldrán cosas diferentes :joy: :joy:. Yo estaré ahí para ayudaros uno a uno (¡tened paciencia!)
+* Como cada uno tiene su propio ordenador, a cada uno le saldrán cosas diferentes :joy: :joy:. Yo estaré ahí para ayudaros uno a uno (Es lo bueno de los talleres presenciles)... pero... ¡tened paciencia!. No puedo estar con todos a la vez
 
 TODO
 
