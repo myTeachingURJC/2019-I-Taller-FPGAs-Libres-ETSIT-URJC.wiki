@@ -20,7 +20,7 @@
 
 La versión que vamos a instalar es la última, que al día de hoy (miércoles 9-oct) es la **5.0-Nightly** (pero igual mañana tenemos una nueva :joy: :joy:)
 
-* Descargar la última Nightly que hay en este enlace: [Icestudio-nightly](https://icestudio.io/#lk-download). Elige el ejecutable para tu sistema operativo y bájalo
+* **Descargar** la última Nightly que hay en este enlace: [Icestudio-nightly](https://icestudio.io/#lk-download). Elige el ejecutable para tu sistema operativo y bájalo
 
 TODO
 
