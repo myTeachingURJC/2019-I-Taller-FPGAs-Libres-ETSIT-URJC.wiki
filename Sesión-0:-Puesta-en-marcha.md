@@ -10,16 +10,16 @@
 
 ## Listado de inscritos al taller
 
-* Javier De La Canóniga Carbajo
-* Ignacio Cruz de la Haza
-* Sergio Valenzuela Velasco
-* Fernando González Ramos
-* Vidal	Perez Bohoyo
-* Iván	López Broceño
-* John	Amachi Cielo
-* Jhon Alejandro Delgado Lasprilla
-* David Santiago Medina Altamirano
-* Adrián Cabello Garrido
+1. Javier De La Canóniga Carbajo
+2. Ignacio Cruz de la Haza
+3. Sergio Valenzuela Velasco
+4. Fernando González Ramos
+5. Vidal	Perez Bohoyo
+6. Iván	López Broceño
+7. John	Amachi Cielo
+8. Jhon Alejandro Delgado Lasprilla
+9. David Santiago Medina Altamirano
+10. Adrián Cabello Garrido
 
 
 ## Material que debes traer
