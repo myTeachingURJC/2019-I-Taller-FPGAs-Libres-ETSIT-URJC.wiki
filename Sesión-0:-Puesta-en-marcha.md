@@ -10,19 +10,18 @@
 
 ## Listado de inscritos al taller
 
-| Num | Nombre | Placa entregada :heavy_check_mark:| Devuelta |
+| Num | Nombre | Placa :heavy_check_mark:| Recogida |
 |-----|--------|-----------------|-----------|
 | 1   | Javier De La Canóniga Carbajo |  |  |
-
-2. Ignacio Cruz de la Haza
-3. Sergio Valenzuela Velasco
-4. Fernando González Ramos
-5. Vidal	Perez Bohoyo
-6. Iván	López Broceño
-7. John	Amachi Cielo
-8. Jhon Alejandro Delgado Lasprilla
-9. David Santiago Medina Altamirano
-10. Adrián Cabello Garrido
+| 2   | Ignacio Cruz de la Haza |   |  |
+| 3   | Sergio Valenzuela Velasco | | |
+| 4   | Fernando González Ramos |  |  |
+| 5   | Vidal	Perez Bohoyo  |  |  |
+| 6   | Iván	López Broceño |  |  |
+| 7   | John	Amachi Cielo  |  |  |
+| 8   | Jhon Alejandro Delgado Lasprilla |  |  |
+| 9   | David Santiago Medina Altamirano | | |
+| 10  | Adrián Cabello Garrido |  |  |
 
 
 ## Material que debes traer
