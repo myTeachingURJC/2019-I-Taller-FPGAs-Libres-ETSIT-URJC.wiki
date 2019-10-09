@@ -1,3 +1,5 @@
+![](https://github.com/myTeachingURJC/2019-I-Taller-FPGAs-Libres-ETSIT-URJC/raw/master/wiki/Sesion-0/Portada/portada.png)
+
 ## Ficha
 
 * **Fecha**: 10-oct-2019
