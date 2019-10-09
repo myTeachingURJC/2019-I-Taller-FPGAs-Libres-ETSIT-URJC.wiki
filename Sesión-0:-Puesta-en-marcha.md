@@ -10,7 +10,10 @@
 
 ## Listado de inscritos al taller
 
-1. Javier De La Canóniga Carbajo
+| Num | Nombre | Placa entregada :heavy_check_mark:| Devuelta |
+|-----|--------|-----------------|-----------|
+| 1   | Javier De La Canóniga Carbajo |  |  |
+
 2. Ignacio Cruz de la Haza
 3. Sergio Valenzuela Velasco
 4. Fernando González Ramos
