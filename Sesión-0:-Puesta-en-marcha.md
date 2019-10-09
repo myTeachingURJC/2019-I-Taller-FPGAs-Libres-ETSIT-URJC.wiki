@@ -8,6 +8,12 @@
 * **Actividades**: Entrega de placas. Instalación de Icestudio. Comprobación que esté funcionando
 * **Objetivos**: Que esté todo listo para poder empezar con la sesión 1 la siguiente semana. En otros talleres se ha perdido mucho tiempo con la intalación, por eso hemos preparado esta sesión 0. Habrá muchos que lo instaléis muy rápidamente. Os podréis ir y nos vemos en la sesión 1. Cualquier problema que surga, no hay problema. Tenemos una semana entera para solucionarlo :-)
 
+## Material que debes traer
+
+* **Un ordenador portátil**, con el Sistema operativo que normalmente uses: Linux, Mac ó Windows
+* **Conexión a internet**: Tu portátil debe tener la conexión a internet operativa. La necesitaremos para descargar el software e instalarlo
+* **Un cable USB-microUSB**: como el que se usa para conectar el móvil al ordenador. Es el que necesitas para conectar la placa a tu ordeandor y cargar los circuitos en la FPGA
+
 ## Instalación de Icestudio
 
 TODO
