@@ -42,9 +42,13 @@ La **versión** que vamos a instalar es la **última**, que al día de hoy (mié
 
 * Como cada uno tiene su propio ordenador, a cada uno le saldrán cosas diferentes :joy: :joy:. Yo estaré ahí para ayudaros uno a uno (Es lo bueno de los talleres presenciles)... pero... ¡tened paciencia!. No puedo estar con todos a la vez
 
-### Software adicional
+## Instalaciones adicionales
 
-* Script communicator
+* **Script communicator**. Terminal para comunicaciones serie. Instrucciones de instalación: [Tutorial 30: Puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie#instalaci%C3%B3n-del-scriptcommunicator)
+
+* Colección Jedi: TODO
+
+## Tests de validación
 
 
 
