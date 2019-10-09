@@ -8,6 +8,20 @@
 * **Actividades**: Entrega de placas. Instalación de Icestudio. Comprobación que esté funcionando
 * **Objetivos**: Que esté todo listo para poder empezar con la sesión 1 la siguiente semana. En otros talleres se ha perdido mucho tiempo con la intalación, por eso hemos preparado esta sesión 0. Habrá muchos que lo instaléis muy rápidamente. Os podréis ir y nos vemos en la sesión 1. Cualquier problema que surga, no hay problema. Tenemos una semana entera para solucionarlo :-)
 
+## Listado de inscritos al taller
+
+* Javier De La Canóniga Carbajo
+* Ignacio Cruz de la Haza
+* Sergio Valenzuela Velasco
+* Fernando González Ramos
+* Vidal	Perez Bohoyo
+* Iván	López Broceño
+* John	Amachi Cielo
+* Jhon Alejandro Delgado Lasprilla
+* David Santiago Medina Altamirano
+* Adrián Cabello Garrido
+
+
 ## Material que debes traer
 
 * **Un ordenador portátil**, con el Sistema operativo que normalmente uses: Linux, Mac ó Windows
