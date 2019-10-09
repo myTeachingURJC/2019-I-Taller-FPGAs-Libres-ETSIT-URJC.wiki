@@ -50,6 +50,16 @@ La **versión** que vamos a instalar es la **última**, que al día de hoy (mié
 
 ## Tests de validación
 
+Antes de terminar la sesión 0 nos tenemos que asegurar de que los siguientes puntos están funcionando:
+
+* Icestudio arranca (y tenemos controlado cómo arrancarlo)
+* Que se descarga correctamente el circuito "Hola mundo": Colección **Default**: **Archivo/Ejemplos/1-Básico/01-Un LED**
+* Colección Jedi correctamente instalada: Colocar un bit constante a 1: Const/Bits-1
+* Podemos hacer copy&paste de los elementos en icestudio (probar con el bloque Bit-1)
+* Puerto serie funciona correctamente: 
+    * Cargar circuito de ejemplo de la colección Jedi: Ejemplos/Test/02-Serial-eco de la colección Jedi
+    * Abrir script comunicator, a 115200 baudios
+
 TODO
 
 ## Recursos
