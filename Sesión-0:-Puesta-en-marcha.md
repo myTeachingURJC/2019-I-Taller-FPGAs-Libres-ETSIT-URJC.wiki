@@ -42,6 +42,12 @@ La **versión** que vamos a instalar es la **última**, que al día de hoy (mié
 
 * Como cada uno tiene su propio ordenador, a cada uno le saldrán cosas diferentes :joy: :joy:. Yo estaré ahí para ayudaros uno a uno (Es lo bueno de los talleres presenciles)... pero... ¡tened paciencia!. No puedo estar con todos a la vez
 
+### Software adicional
+
+* Script communicator
+
+
+
 TODO
 
 # Licencia
