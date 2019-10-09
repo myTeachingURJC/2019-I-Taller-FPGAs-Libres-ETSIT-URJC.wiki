@@ -52,6 +52,10 @@ La **versión** que vamos a instalar es la **última**, que al día de hoy (mié
 
 TODO
 
+## Recursos
+
+TODO (tutoriales, cuadernos ténicos....)
+
 ## Notas sobre el taller
 
 * (Notas tomadas durante el taller: bugs, problemas, faqs, etc...)
