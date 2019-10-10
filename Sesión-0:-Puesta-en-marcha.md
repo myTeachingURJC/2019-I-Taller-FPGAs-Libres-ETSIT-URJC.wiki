@@ -35,7 +35,7 @@
 | 3   | Sergio Valenzuela Velasco | | |
 | 4   | Fernando González Ramos |  |  |
 | 5   | Vidal	Perez Bohoyo  | :heavy_check_mark: |  |
-| 6   | Iván	López Broceño |  |  |
+| 6   | Iván	López Broceño | :heavy_check_mark: |  |
 | 7   | John	Amachi Cielo  |  |  |
 | 8   | Jhon Alejandro Delgado Lasprilla |  |  |
 | 9   | David Santiago Medina Altamirano | | |
