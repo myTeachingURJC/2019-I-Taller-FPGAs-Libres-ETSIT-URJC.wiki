@@ -16,8 +16,9 @@
 * [Instalaciones adicionales](#instalaciones-adicionales)  
 * [Tests de validación](#tests-de-validaci%C3%B3n)
 * [Recursos](#recursos)
-  * [Para iniciarse](#para-iniciarse)
-  * [Nivel medio](#nivel-medio)
+  * [Para iniciarse](#para-iniciarse)  
+  * [Nivel medio](#nivel-medio)  
+  * [Icestudio](#icestudio)  
 TODO
 
 ## Listado de inscritos al taller
