@@ -37,7 +37,7 @@
 | 5   | Vidal	Perez Bohoyo  | :heavy_check_mark: |  |
 | 6   | Iván	López Broceño | :heavy_check_mark: |  |
 | 7   | John	Amachi Cielo  |  |  |
-| 8   | Jhon Alejandro Delgado Lasprilla |  |  |
+| 8   | Jhon Alejandro Delgado Lasprilla | :heavy_check_mark:  |  |
 | 9   | David Santiago Medina Altamirano |:heavy_check_mark: | |
 | 10  | Adrián Cabello Garrido |  |  |
 
