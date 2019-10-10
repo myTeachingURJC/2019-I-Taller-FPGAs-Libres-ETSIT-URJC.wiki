@@ -23,6 +23,7 @@
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
 * [Licencia](#licencia)
+* [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
 
 ## Listado de inscritos al taller
 
