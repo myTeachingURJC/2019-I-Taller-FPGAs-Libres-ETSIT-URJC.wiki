@@ -90,7 +90,9 @@ Antes de terminar la sesión 0 nos tenemos que asegurar de que **los siguientes 
 * [Icestudio, Nightly-builds](https://icestudio.io/)
 * [Índice de recursos para Icestudio](https://github.com/FPGAwars/icestudio-blocks/wiki)
 
+### VideoBlogs
 
+* [VideoBlogs: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki). Colección de vídeos de diversos temas. Hay muchos sobre el ecosistema de las FPGAs libres y las cosas que van apareciendo
 
 ## Notas sobre el taller
 
