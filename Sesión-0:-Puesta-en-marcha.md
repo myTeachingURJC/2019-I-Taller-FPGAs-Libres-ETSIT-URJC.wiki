@@ -15,7 +15,7 @@
 * [Instalación de Icestudio](#instalaci%C3%B3n-de-icestudio)  
 * [Instalaciones adicionales](#instalaciones-adicionales)  
 * [Tests de validación](#tests-de-validaci%C3%B3n)
-
+* [Recursos](#recursos)
 TODO
 
 ## Listado de inscritos al taller
