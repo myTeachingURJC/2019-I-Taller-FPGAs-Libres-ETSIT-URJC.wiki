@@ -10,6 +10,8 @@
 
 ## Índice
 
+* [Listado de inscritos al taller](#listado-de-inscritos-al-taller)
+
 TODO
 
 ## Listado de inscritos al taller
