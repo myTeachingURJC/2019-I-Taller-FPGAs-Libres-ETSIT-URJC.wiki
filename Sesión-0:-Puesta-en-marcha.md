@@ -10,7 +10,9 @@
 
 ## Índice
 
-* [Listado de inscritos al taller](#listado-de-inscritos-al-taller)
+* [Listado de inscritos al taller](#listado-de-inscritos-al-taller)  
+* [Material que debes traer](#material-que-debes-traer)  
+* []()
 
 TODO
 
