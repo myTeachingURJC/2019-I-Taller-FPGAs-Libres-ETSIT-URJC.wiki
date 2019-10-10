@@ -19,7 +19,8 @@
   * [Para iniciarse](#para-iniciarse)  
   * [Nivel medio](#nivel-medio)  
   * [Icestudio](#icestudio)  
-TODO
+  * [VideoBlogs](#videoblogs)
+* 
 
 ## Listado de inscritos al taller
 
