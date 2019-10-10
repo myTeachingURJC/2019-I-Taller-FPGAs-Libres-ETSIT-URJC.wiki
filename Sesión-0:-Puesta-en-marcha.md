@@ -99,9 +99,22 @@ Antes de terminar la sesión 0 nos tenemos que asegurar de que **los siguientes 
 
 * (Notas tomadas durante el taller: bugs, problemas, faqs, etc...)
 
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/logos-urjc-gsyc-peloto.png)
+
 # Licencia
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos y agradecimientos
+
+* **Carlos Venegas**. Ha implementando las nuevas mejoras de icestudio 0.5: edición de módulos, etiquetas y cantidad de errores corregidos. ¡Muchas gracias!
+* **Jesús Arroyo**. Creador de Icestudio. Gracias a esta herramienta podemos acercar la electrónica digital práctica a mucha más gente. ¡Muchas gracias!
+* **Clifford Wolf** y la comunidad de **FPGAs libres**: Gracias a ellos disponemos de herramientas libres para adaptarlas a nuestros propósitos. Muchísimas gracias
 
 # Enlaces
 
