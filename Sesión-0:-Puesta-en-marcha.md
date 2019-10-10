@@ -71,8 +71,12 @@ Antes de terminar la sesión 0 nos tenemos que asegurar de que **los siguientes 
 
 * [Cuadernos técnicos sobre FPGAs Libres](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki)
 
-### Otros
+### Icestudio
+
+* [Repositorio de Icestudio en Github](https://github.com/FPGAwars/icestudio)
+* [Icestudio, Nightly-builds](https://icestudio.io/)
 * [Índice de recursos para Icestudio](https://github.com/FPGAwars/icestudio-blocks/wiki)
+
 
 
 ## Notas sobre el taller
