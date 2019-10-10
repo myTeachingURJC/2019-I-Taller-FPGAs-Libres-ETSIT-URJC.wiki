@@ -8,6 +8,10 @@
 * **Actividades**: Entrega de placas. Instalación de Icestudio. Comprobación que esté funcionando
 * **Objetivos**: Que esté todo listo para poder empezar con la sesión 1 la siguiente semana. En otros talleres se ha perdido mucho tiempo con la intalación, por eso hemos preparado esta sesión 0. Habrá muchos que lo instaléis muy rápidamente. Os podréis ir y nos vemos en la sesión 1. Cualquier problema que surga, no hay problema. Tenemos una semana entera para solucionarlo :-)
 
+## Índice
+
+TODO
+
 ## Listado de inscritos al taller
 
 | Num | Nombre | Placa :heavy_check_mark:| Recogida |
