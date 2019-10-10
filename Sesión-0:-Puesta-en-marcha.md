@@ -30,7 +30,7 @@
 
 | Num | Nombre | Placa :heavy_check_mark:| Recogida |
 |-----|--------|-----------------|-----------|
-| 1   | Javier De La Canóniga Carbajo |  |  |
+| 1   | Javier De La Canóniga Carbajo | :heavy_check_mark: |  |
 | 2   | Ignacio Cruz de la Haza | :heavy_check_mark:  |  |
 | 3   | Sergio Valenzuela Velasco | | |
 | 4   | Fernando González Ramos | :heavy_check_mark: |  |
