@@ -114,7 +114,7 @@ Antes de terminar la sesión 0 nos tenemos que asegurar de que **los siguientes 
 # Créditos y agradecimientos
 
 * **Carlos Venegas**. Ha implementando las nuevas mejoras de icestudio 0.5: edición de módulos, etiquetas y cantidad de errores corregidos. ¡Muchas gracias!
-* **Jesús Arroyo**. Creador de Icestudio. Gracias a esta herramienta podemos acercar la electrónica digital práctica a mucha más gente. ¡Muchas gracias!
+* [Jesús Arroyo](https://github.com/cavearr). Creador de Icestudio. Gracias a esta herramienta podemos acercar la electrónica digital práctica a mucha más gente. ¡Muchas gracias!
 * **Clifford Wolf** y la comunidad de **FPGAs libres**: Gracias a ellos disponemos de herramientas libres para adaptarlas a nuestros propósitos. Muchísimas gracias
 
 # Enlaces
