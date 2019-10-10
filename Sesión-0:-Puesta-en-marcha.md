@@ -33,7 +33,7 @@
 | 1   | Javier De La Canóniga Carbajo |  |  |
 | 2   | Ignacio Cruz de la Haza | :heavy_check_mark:  |  |
 | 3   | Sergio Valenzuela Velasco | | |
-| 4   | Fernando González Ramos |  |  |
+| 4   | Fernando González Ramos | :heavy_check_mark: |  |
 | 5   | Vidal	Perez Bohoyo  | :heavy_check_mark: |  |
 | 6   | Iván	López Broceño | :heavy_check_mark: |  |
 | 7   | John	Amachi Cielo  |  |  |
