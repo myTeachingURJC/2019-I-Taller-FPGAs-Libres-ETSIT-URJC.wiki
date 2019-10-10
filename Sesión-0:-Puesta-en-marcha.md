@@ -74,7 +74,7 @@ Antes de terminar la sesión 0 nos tenemos que asegurar de que **los siguientes 
 ## Recursos
 
 ### Para iniciarse
-* [Tutorial de Electrónica Digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
+* [Tutorial de Electrónica Digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki) (**¡¡Empieza por aquí!!** :smiley:)
 * [FPGAwars](http://fpgawars.github.io/): Página principal
 * [Grupo de FPGAwars](https://groups.google.com/forum/#!forum/fpga-wars-explorando-el-lado-libre). Grupo de Google donde se habla sobre FPGAs Libres
 
