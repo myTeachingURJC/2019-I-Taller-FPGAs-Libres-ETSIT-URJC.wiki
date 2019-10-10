@@ -21,6 +21,7 @@
   * [Icestudio](#icestudio)  
   * [VideoBlogs](#videoblogs)
 * [Notas sobre el taller](#notas-sobre-el-taller)
+* [Autor](#autor)
 
 ## Listado de inscritos al taller
 
@@ -99,12 +100,9 @@ Antes de terminar la sesión 0 nos tenemos que asegurar de que **los siguientes 
 
 * (Notas tomadas durante el taller: bugs, problemas, faqs, etc...)
 
-
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 
