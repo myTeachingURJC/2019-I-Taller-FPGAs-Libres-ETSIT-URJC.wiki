@@ -52,7 +52,7 @@
 
 [Icestudio](https://github.com/FPGAwars/icestudio) está en desarrollo, y evoluciondo muy rápido, por lo que la mayoría de la información que hay en internet ya está obsoleta :sweat_smile: :sweat_smile:
 
-La **versión** que vamos a instalar es la **última**, que al día de hoy (miércoles 9-oct) es la **5.0-Nightly** (pero igual mañana tenemos una nueva :joy: :joy:)
+La **versión** que vamos a instalar es la **última**, que al día de hoy (miércoles 9-oct) es la **5.0-Nightly** (pero en breve tendremos una nueva :joy: :joy:)
 
 * **Descargar** la última Nightly que hay en este enlace: [Icestudio-nightly](https://icestudio.io/#lk-download). Elige el ejecutable para tu sistema operativo y bájalo
 
