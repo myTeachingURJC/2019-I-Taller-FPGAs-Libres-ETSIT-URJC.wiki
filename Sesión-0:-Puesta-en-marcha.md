@@ -22,6 +22,7 @@
   * [VideoBlogs](#videoblogs)
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
+* [Licencia](#licencia)
 
 ## Listado de inscritos al taller
 
