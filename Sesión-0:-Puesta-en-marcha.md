@@ -20,7 +20,7 @@
   * [Nivel medio](#nivel-medio)  
   * [Icestudio](#icestudio)  
   * [VideoBlogs](#videoblogs)
-* 
+* [Notas sobre el taller](#notas-sobre-el-taller)
 
 ## Listado de inscritos al taller
 
