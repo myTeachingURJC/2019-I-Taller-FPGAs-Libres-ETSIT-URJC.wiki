@@ -13,7 +13,8 @@
 * [Listado de inscritos al taller](#listado-de-inscritos-al-taller)  
 * [Material que debes traer](#material-que-debes-traer)  
 * [Instalación de Icestudio](#instalaci%C3%B3n-de-icestudio)  
-* [Instalaciones adicionales](#instalaciones-adicionales)
+* [Instalaciones adicionales](#instalaciones-adicionales)  
+* [Tests de validación](#tests-de-validaci%C3%B3n)
 
 TODO
 
