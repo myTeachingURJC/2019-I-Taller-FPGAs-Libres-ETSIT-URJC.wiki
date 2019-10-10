@@ -16,6 +16,7 @@
 * [Instalaciones adicionales](#instalaciones-adicionales)  
 * [Tests de validación](#tests-de-validaci%C3%B3n)
 * [Recursos](#recursos)
+  * [Para iniciarse](#para-iniciarse)
 TODO
 
 ## Listado de inscritos al taller
