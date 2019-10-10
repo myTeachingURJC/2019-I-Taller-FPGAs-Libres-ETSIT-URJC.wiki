@@ -17,6 +17,7 @@
 * [Tests de validación](#tests-de-validaci%C3%B3n)
 * [Recursos](#recursos)
   * [Para iniciarse](#para-iniciarse)
+  * [Nivel medio](#nivel-medio)
 TODO
 
 ## Listado de inscritos al taller
