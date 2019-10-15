@@ -17,6 +17,7 @@
 ## Índice
 
 
+* [Introducción](#introducci%C3%B3n)
 * [Cables y LEDs](#cables-y-leds)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
