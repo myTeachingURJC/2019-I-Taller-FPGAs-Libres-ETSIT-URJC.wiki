@@ -74,6 +74,13 @@
 ### Reto 4: Pulsador controlando un LED
 
 * Pin de entrada
+* Pulsadores de entrada: SW1 y SW2
+* Control directo del botón al LED
+* No pulsado: entra un 0
+* Pulsado: entra un 1
+* Circuito **sin memoria**: el estado del LED depende del presente
+
+
 
 
 
