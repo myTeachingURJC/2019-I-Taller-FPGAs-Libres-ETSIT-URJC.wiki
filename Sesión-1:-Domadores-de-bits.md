@@ -73,8 +73,8 @@ El contenido de esta documentación es sólo el **Guión** que iremos siguiendo
 
 #### Practicando con el cableado
 
-* Ejercicio: Encender 4 LEDs
-* Ejercicio: Encennder 8 LEDs
+* **Ejercicio 2-1**: Encender 4 LEDs
+* **Ejercicio 2-2**: Encennder 8 LEDs
 
 ### Reto 3: Encendiendo un LED con etiquetas
 
@@ -102,6 +102,16 @@ El contenido de esta documentación es sólo el **Guión** que iremos siguiendo
 
 * Copy & paste del circuito
 * ¡Dos circuitos en paralelo! ¡Independientes!
+* **Ejercicio 5-1**: Conectar un pulsador a los LEDs pares (con la etiqueta Boton1). Conectar el otro pulsador a los LEDs impares (con la etiqueta Boton2)
+
+## Modificando un Bit: NOT
+
+Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 se convierte en 1
+
+### Reto 6: Pulsador invertido
+
+
+
 
 
 
