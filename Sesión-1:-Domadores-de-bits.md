@@ -63,6 +63,18 @@
 
 * Problema del cableado
 * ¡Usamos etiquetas!
+* Etiqueta entrada - etiqueta de salida
+* Conexión etiqueta de salida a dos LEDs
+* Dos etiquetas de salida iguales
+* ¡Cuidado con el nombre etiquetas! si no coinciden: no es un error. Simplemente no hay conexión, igual que si los bloques están separados (En el TODO para versiones futuras)
+* Cambio de color en etiquetas
+
+## Entradas y pulsadores
+
+### Reto 4: Pulsador controlando un LED
+
+* Pin de entrada
+
 
 
 
