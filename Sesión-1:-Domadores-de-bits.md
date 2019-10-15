@@ -61,6 +61,9 @@
 
 ### Reto 3: Encendiendo un LED con etiquetas
 
+* Problema del cableado
+* ¡Usamos etiquetas!
+
 
 
 
