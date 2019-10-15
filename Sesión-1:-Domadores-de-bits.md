@@ -21,7 +21,7 @@
 * [Cables y LEDs](#cables-y-leds)
   * [Reto 1: Encender un LED](#reto-1-encender-un-led)
     * [Explorando el ejemplo](#explorando-el-ejemplo)
-    * []()
+    * [Navegación en Icestudio](#navegaci%C3%B3n-en-icestudio)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
