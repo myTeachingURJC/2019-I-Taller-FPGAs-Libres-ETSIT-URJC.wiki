@@ -14,15 +14,22 @@
   * Sensores de IR
   * Servos y zumbadores
    
-
 ## Índice
 
+
+* [Cables y LEDs](#cables-y-leds)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
 * [Enlaces](#enlaces)
+
+## Introducción
+
+Esta es una **sesión interactiva**, en vivo. Iremos haciendo juntos diferentes circuitos, en orden de dificultad creciente para aprender los conceptos desde la práctica
+
+El contenido de esta documentación es sólo el **Guión** que iremos siguiendo
 
 ## Cables y LEDs
 
