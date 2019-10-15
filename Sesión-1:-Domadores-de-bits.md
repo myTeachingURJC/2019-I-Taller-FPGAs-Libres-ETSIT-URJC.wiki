@@ -26,6 +26,7 @@
     * [Practicando con el cableado](#practicando-con-el-cableado)
       * Ejercicio 2-1  
       * Ejercicio 2-2  
+  * [Encendiendo un LED con etiquetas](#reto-3-encendiendo-un-led-con-etiquetas)  
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
