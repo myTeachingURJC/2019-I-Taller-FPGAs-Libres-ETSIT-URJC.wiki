@@ -20,6 +20,8 @@
 * [Introducción](#introducci%C3%B3n)
 * [Cables y LEDs](#cables-y-leds)
   * [Reto 1: Encender un LED](#reto-1-encender-un-led)
+    * [Explorando el ejemplo](#explorando-el-ejemplo)
+    * []()
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
