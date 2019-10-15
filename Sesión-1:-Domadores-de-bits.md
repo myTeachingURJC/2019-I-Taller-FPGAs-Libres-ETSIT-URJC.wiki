@@ -121,7 +121,9 @@ Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 
 
 * **Ejercicio 6-1**: Conecta el otro pulsador a otro LED, sin NOT, para comparar
 
+### Reto 7: Dos LEDs en oposición de fase
 
+* Circuito de un pulsador conectado a dos LEDs. Los LEDs siempre están en estados diferentes: cuando uno encendido, el otro apagado, y vice-versa
 
 
 
