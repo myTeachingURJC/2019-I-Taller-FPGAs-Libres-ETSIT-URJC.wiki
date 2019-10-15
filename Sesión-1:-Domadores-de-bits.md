@@ -118,7 +118,7 @@ Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 
 |   0     |      1       |
 |   1     |      0       |
 
-
+* **Ejercicio 6-1**: Conecta el otro pulsador a otro LED, sin NOT, para comparar
 
 
 
