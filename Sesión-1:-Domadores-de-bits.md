@@ -101,7 +101,7 @@ El contenido de esta documentación es sólo el **Guión** que iremos siguiendo
 ### Reto 5: Dos pulsadores controlando un LED cada uno
 
 * Copy & paste del circuito
-* ¡Dos circuitos en paralelo! ¡Independiente!
+* ¡Dos circuitos en paralelo! ¡Independientes!
 
 
 
