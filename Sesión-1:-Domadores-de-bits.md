@@ -23,6 +23,9 @@
     * [Explorando el ejemplo](#explorando-el-ejemplo)
     * [Navegación en Icestudio](#navegaci%C3%B3n-en-icestudio)
   * [Reto 2: Encender dos LEDs](#reto-2-encender-dos-leds)
+    * [Practicando con el cableado](#practicando-con-el-cableado)
+      * Ejercicio 2-1  
+      * Ejercicio 2-2  
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
