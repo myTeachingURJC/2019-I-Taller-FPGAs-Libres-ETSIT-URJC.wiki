@@ -27,6 +27,7 @@
       * Ejercicio 2-1  
       * Ejercicio 2-2  
   * [Encendiendo un LED con etiquetas](#reto-3-encendiendo-un-led-con-etiquetas)  
+* [Entradas y pulsadores](#entradas-y-pulsadores)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
