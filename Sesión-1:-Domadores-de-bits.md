@@ -44,6 +44,15 @@
 
 
 ### Reto 2: Encender dos LEDs
+* Copy & paste del reto 1
+* NO PUEDE HABER DOS SALIDAS IGUALES!!
+* Tampoco puede tirar dos cables a la misma salida
+* IDEA: Dos circuitos en paralelo
+* Colocar un bit 0 sobre un bit a 1
+* Mostrar que se colocan unos bloques sobre otros para sustituir
+* Borrar bloque 0
+* Tirar un segundo cable
+* Mover el cable
 
 
 
