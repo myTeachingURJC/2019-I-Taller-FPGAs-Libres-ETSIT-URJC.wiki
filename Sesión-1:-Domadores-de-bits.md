@@ -152,7 +152,7 @@ Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 
 * Conectar los pulsadores a dos LEDs
 * Tenemos 3 circuitos en paralelo funcionando
 * Dar vueltas al spiner y apretar los pulsadores a la vez
-
+* El spiner nos sirve como una bomba de bits
 
 
 
