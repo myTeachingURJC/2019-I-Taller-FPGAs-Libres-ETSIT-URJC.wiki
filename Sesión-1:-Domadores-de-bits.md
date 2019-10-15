@@ -54,6 +54,14 @@
 * Tirar un segundo cable
 * Mover el cable
 
+#### Practicando con el cableado
+
+* Ejercicio: Encender 4 LEDs
+* Ejercicio: Encennder 8 LEDs
+
+### Reto 3: Encendiendo un LED con etiquetas
+
+
 
 
 
