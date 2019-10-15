@@ -24,6 +24,14 @@
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
 * [Enlaces](#enlaces)
 
+## Cables y LEDs
+
+### Reto 1: Encender un LED
+
+* Bit constante
+* Pin de salida
+* Síntesis del circuito 
+
 
 
 ## Notas sobre el taller
