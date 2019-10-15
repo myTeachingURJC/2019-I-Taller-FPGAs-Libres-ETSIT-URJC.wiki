@@ -131,6 +131,17 @@ Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 
 * Circuito de un pulsador conectado a dos LEDs. Los LEDs siempre están en estados diferentes: cuando uno encendido, el otro apagado, y vice-versa
 * **Ejercicio 7-1**: Con un único pulsador hacer que se enciendan los LEDs pares al apretarlo, y los impares al soltarlo
 
+## Sensores de infrarrojos (IR)
+
+### Reto 8: Comprobando estado del IR en los LEDs
+
+* Conectar el sensor de IR a una entrada Dx (por ejemplo D0)
+* Tirar un cable a un LED para ver su funcionamiento
+* Ver con el móvil el emisor
+* ¡Colocar un spiner!
+
+
+
 
 
 
