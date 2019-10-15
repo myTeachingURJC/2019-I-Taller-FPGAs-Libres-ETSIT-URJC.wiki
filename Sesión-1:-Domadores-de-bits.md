@@ -22,6 +22,7 @@
   * [Reto 1: Encender un LED](#reto-1-encender-un-led)
     * [Explorando el ejemplo](#explorando-el-ejemplo)
     * [Navegación en Icestudio](#navegaci%C3%B3n-en-icestudio)
+  * [Reto 2: Encender dos LEDs](#reto-2-encender-dos-leds)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
