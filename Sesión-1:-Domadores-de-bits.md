@@ -42,6 +42,12 @@
 * Pin de salida del bloque (verde)
 * Edición del bloque
 
+#### Navegación en Icestudio
+* Zoom in/ Zoom-out
+* Desplazamiento
+* Selección de bloques
+* Centrado del circuito: ctr-p1
+* Pantallazo: ctrl-P
 
 ### Reto 2: Encender dos LEDs
 * Copy & paste del reto 1
