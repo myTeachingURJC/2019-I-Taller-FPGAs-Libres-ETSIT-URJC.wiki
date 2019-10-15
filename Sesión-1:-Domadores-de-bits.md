@@ -144,10 +144,14 @@ Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 
 * Interruptor de alimentación de periféricos de la Icezum
 * Ver con el móvil el emisor
 * Tirar un cable a un LED para ver su funcionamiento
-* ¡Colocar un spiner!
 * Pruebas con la cinta aislante negra
 
+### Reto 9: Sensor IR con spiner y pulsadores
 
+* Conectar el IR a un LED
+* Conectar los pulsadores a dos LEDs
+* Tenemos 3 circuitos en paralelo funcionando
+* Dar vueltas al spiner y apretar los pulsadores a la vez
 
 
 
