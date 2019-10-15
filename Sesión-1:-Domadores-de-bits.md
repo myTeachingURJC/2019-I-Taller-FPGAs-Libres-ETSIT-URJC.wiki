@@ -41,6 +41,11 @@ Esta es una **sesión interactiva**, en vivo. Iremos haciendo juntos diferentes 
 
 El contenido de esta documentación es sólo el **Guión** que iremos siguiendo
 
+## Material
+
+* Placa FPGA Icezum Alhambra
+* Sensor de Infrarrojos (IR)
+
 ## Cables y LEDs
 
 ### Reto 1: Encender un LED
@@ -136,10 +141,11 @@ Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 
 ### Reto 8: Comprobando estado del IR en los LEDs
 
 * Conectar el sensor de IR a una entrada Dx (por ejemplo D0)
-* Tirar un cable a un LED para ver su funcionamiento
+* Interruptor de alimentación de periféricos de la Icezum
 * Ver con el móvil el emisor
+* Tirar un cable a un LED para ver su funcionamiento
 * ¡Colocar un spiner!
-
+* Pruebas con la cinta aislante negra
 
 
 
