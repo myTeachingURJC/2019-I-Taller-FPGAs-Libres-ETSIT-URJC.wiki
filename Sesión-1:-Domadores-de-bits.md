@@ -5,8 +5,15 @@
 * **Fecha**: 17-oct-2019
 * **Lugar**: L3-104
 * **Horario**: 16h-18h
-* **Actividades**: 
+* **Actividades**: Practicar. Practicar. Practicar
 * **Objetivos**: 
+  * Domar a los bits, para que hagan lo que nosotros queremos
+  * Entrada/salida de bits
+  * Manipulación y combinaciones de bits: puertas lógicas
+  * Cables
+  * Sensores de IR
+  * Servos y zumbadores
+   
 
 ## Índice
 
