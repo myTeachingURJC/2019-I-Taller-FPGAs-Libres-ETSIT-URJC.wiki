@@ -79,6 +79,13 @@
 * No pulsado: entra un 0
 * Pulsado: entra un 1
 * Circuito **sin memoria**: el estado del LED depende del presente
+* ¿Cómo se programaría esto en arduino?. Pensamiento secuencial
+
+### Reto 5: Dos pulsadores controlando un LED cada uno
+
+* Copy & paste del circuito
+* ¡Dos circuitos en paralelo! ¡Independiente!
+
 
 
 
