@@ -109,6 +109,14 @@ El contenido de esta documentación es sólo el **Guión** que iremos siguiendo
 Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 se convierte en 1
 
 ### Reto 6: Pulsador invertido
+* Comportamiento inverso: LED encendido. Al apretar el pulsador se apaga
+* La puerta NOT tiene 1 bit de entrada y 1 bit de salida
+* Estos circuitos se especifican por su TABLA DE VERDAD
+
+| Entrada | Salida (NOT) |
+|---------|--------------|
+|   0     |      1       |
+|   1     |      0       |
 
 
 
