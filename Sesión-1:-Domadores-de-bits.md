@@ -31,6 +31,20 @@
 * Bit constante
 * Pin de salida
 * Síntesis del circuito 
+* Cambiar pin de salida para ir hacia otro LED
+* Cambiar pin de salida para ir hacia otra salida de la placa (D0, GP1...)
+
+#### Explorando el ejemplo
+
+* Añadir comentarios: Markdown
+* Entrar en el bloque Bit 1
+* código Verilog
+* Pin de salida del bloque (verde)
+* Edición del bloque
+
+
+### Reto 2: Encender dos LEDs
+
 
 
 
