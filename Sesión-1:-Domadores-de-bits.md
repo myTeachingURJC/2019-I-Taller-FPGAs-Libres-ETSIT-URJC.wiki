@@ -45,6 +45,11 @@ El contenido de esta documentación es sólo el **Guión** que iremos siguiendo
 
 * Placa FPGA Icezum Alhambra
 * Sensor de Infrarrojos (IR)
+* Zumbador
+* Servos
+* Potenciómetro
+* Sensor de Luz (LDR)
+* Spiner
 
 ## Cables y LEDs
 
