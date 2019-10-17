@@ -33,6 +33,7 @@
     * Ejercicio 5-1
 * [Modificando un bit: NOT](#modificando-un-bit-not)
   * [Reto 6: Pulsador invertido](#reto-6-pulsador-invertido)
+    * Ejercicio 6-1
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
