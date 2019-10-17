@@ -339,6 +339,7 @@ Los bits los combinamos mediante puertas lógicas. Vamos a aprender la primera: 
 ### Reto 26: Ráfaga de pitidos controlada con IR
 
 * ¿Cómo hacemos que esta ráfaga se habilite/deshabilite según un IR externo?
+* Añadimos otra AND de habilitación
 
 
 ## Notas sobre el taller
