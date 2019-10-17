@@ -35,6 +35,7 @@
   * [Reto 6: Pulsador invertido](#reto-6-pulsador-invertido)
     * Ejercicio 6-1
   * [Reto 7: Dos LEDs en oposición de fase](#reto-7-dos-leds-en-oposici%C3%B3n-de-fase)
+    * Ejercicio 7-1
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
