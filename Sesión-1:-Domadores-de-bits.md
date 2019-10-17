@@ -51,6 +51,7 @@
 * [EXPERIMENTANDO con la frecuencia](#experimentando-con-la-frecuencia)
   * [Reto 16: Bajas frecuencias (<1Hz)](#reto-16-bajas-frecuencias--1hz)
   * [Reto 17: Parpadeo a 1Hz y Baja frecuencia: Corazones en paralelo](#reto-17-parpadeo-a-1hz-y-baja-frecuencia-corazones-en-paralelo)
+  * [Reto 18: Corazón moviendo un servo](#reto-18-coraz%C3%B3n-moviendo-un-servo)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
