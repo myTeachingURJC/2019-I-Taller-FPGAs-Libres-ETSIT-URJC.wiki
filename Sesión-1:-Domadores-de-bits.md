@@ -235,6 +235,13 @@ Con los elementos que ya tenemos, podemos experimentar con muchas cosas. Antes d
 * Hacer un circuito con periodo 2:  1 segundo el LED encendido, y un segundo el LED apagado
 * Usamos el corazón con unidades de segundos
 
+### Reto 17: Parpadeo a 1Hz y Baja frecuencia: Corazones en paralelos
+
+* Esto es hardware, las cosas van en paralelo. Coloquemos dos corazones, uno en Hz y otro en segundos. Van en paralelo  
+* Nuestro LED parpadean a 1Hz será nuestra referencia
+
+
+
 
 
 
