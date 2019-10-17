@@ -256,6 +256,25 @@ Con los elementos que ya tenemos, podemos experimentar con muchas cosas. Antes d
 * Nuestro LED parpadean a 1Hz será nuestra referencia
 
 
+### Reto 18: Corazón moviendo un servo
+
+* Corazón a 1Hz haciendo parpadear el LED7: Referencia
+* Corazón de 4 segundos moviendo un servo en paralelo
+* Probar con otros periodos
+
+### Reto 19: Parpadeo de un LED: Subiendo la frecuencia a 20Hz
+
+* Circuito con el LED de referencia parpadeando a 1Hz
+* Otro corazón de 1Hz haciendo parpadear otro LED
+* Subir la frecuencia del segundo LED: 2, 4, 10... hasta 20Hz
+* Seguir subiendo: 30, 40, 50, 60... ¿Qué ocurre? ¿Por qué deja de parpadear el LED?
+* En realidad el LED sí que parpadea... pero.... ¡NO LO VEMOS! Hemos alcanzado la frecuencia máxima del ojo humano: unos 60Hz. A patir de esas frecuencias no notamos los parpadeos y cambios, y nos da la sensación de continuidad. Esa es en lo que se basan las pantallas y dispositivos electrónicos que nos muestran información
+
+### Reto 20: Escuchando tono de 60Hz. Pasando al sentido del oído 
+
+* A partir de 50hz-60hz nuestro ojo todo lo verá igual. Ya no distinguimos
+* ¿Qué pasa con el oido? Vamos a "escuchar" esa frecuencia de 50Hz por el zumbador
+
 
 
 
