@@ -198,6 +198,13 @@ Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 
 * El componente servoBit internamente tiene componentes más avanzados (que no hemos visto todavía) y que necesitan de la entrada del **reloj del sistema**. Es el cuadrado superior izquierdo que se encuentra en el componente. Está conectado al reloj del sistema, que es de **12Mhz**
 * Jugar con el circuito. Observar que mientras se juega con el servo, el spiner y resto de componentes de los circuitos anteriores siguen funcionando: TODO VA EN PARALELO
 
+### Reto 13: Servobit activado por sensor IR
+
+* La posición la determina el estado del sensor IR
+* Es un circuito combinacional: Sólo se preocupa del presente. No recuerda nada del pasado (no tiene memoria)
+* Ejemplo de la barrera que se levanta al detectar presencia
+
+
 
 
 ## Notas sobre el taller
