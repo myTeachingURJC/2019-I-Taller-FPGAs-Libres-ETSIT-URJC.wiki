@@ -215,7 +215,15 @@ Para que las cosas se **muevan solas**, hay que **bombear bits**. Hasta ahora es
 
 ### Reto 14: Bombeando bits al LED: Parpadeo
 
+* Conexión de un corazón (Hz) a un LED
+* Bombeamos bits constantemente: 0,1,0,1,0,1,0,1,0,1...
+* **Ejercicio 14-1**: Dos LEDs parpadeando alternativamente (en oposición)
 
+### Reto 15: Cambiando la frecuencia
+
+* El corazón tiene un entrada en la parte superior: Es para introducir un parámetro
+* ¡Ojo! Es un parámetro! Es constante. Una vez sintetizado y cargado queda fijado  
+* Cambiamos la frecuencia a 2Hz, 4Hz... para probar
 
 
 ## Notas sobre el taller
