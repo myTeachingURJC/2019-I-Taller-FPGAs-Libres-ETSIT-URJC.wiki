@@ -54,6 +54,7 @@
   * [Reto 18: Corazón moviendo un servo](#reto-18-coraz%C3%B3n-moviendo-un-servo)  
   * [Reto 19: Parpadeo de un LED: Subiendo la frecuencia a 20Hz](#reto-19-parpadeo-de-un-led-subiendo-la-frecuencia-a-20hz)
   * [Reto 20: Escuchando tono de 60Hz: Pasando al sentido del oído](#reto-20-escuchando-tono-de-60hz-pasando-al-sentido-del-o%C3%ADdo)
+  * [Reto 21: 8 LEDs parpadeando en paralelo a diferentes frecuencias](#reto-21-8-leds-parpadeando-en-paralelo-a-diferentes-frecuencias)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
