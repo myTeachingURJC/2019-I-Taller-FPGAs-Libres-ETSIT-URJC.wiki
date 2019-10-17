@@ -327,6 +327,16 @@ Los bits los combinamos mediante puertas lógicas. Vamos a aprender la primera: 
 * Pero también nos sirve para poner el spiner.... y "escuchar" la velocidad a la que se mueve...
 * Este también es el principio de funcionamiento de un enconder, que permite conocer la posición y la velocidad de un motor
 
+### Reto 25: Ráfaga de pitidos
+
+* Usar un corazón de 1Hz para habilitar/deshabilitar el sonido
+* Cambiar la velocidad de la ráfaga de pitidos: 1hz, 2, 4...10
+
+### Reto 26: Ráfaga de pitidos controlada con IR
+
+* ¿Cómo hacemos que esta ráfaga se habilite/deshabilite según un IR externo?
+
+
 ## Notas sobre el taller
 
 * (Notas tomadas durante el taller: bugs, problemas, faqs, etc...)
