@@ -362,6 +362,7 @@ Los bits los combinamos mediante puertas lógicas. Vamos a aprender la primera: 
 Si no has podido asistir al taller, en estos enlaces encontrarás ejemplos e información sobre lo que hemos hecho en esta sesión del taller:
 
 * [Todos los ejemplos que se han hecho están subidos al repositorio](https://github.com/myTeachingURJC/2019-I-Taller-FPGAs-Libres-ETSIT-URJC/tree/master/wiki/Sesion-1/Retos)
+* [Videoblog 28: Etiquetas en Icestudio](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-28:-Etiquetas-en-Icestudio)
 * [Tutorial 4: Mi primer circuito. Encendiendo un LED](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-4:-Mi-primer-circuito.-Encendiendo-un-led)
 * [Tutorial 5: Bombeando bits](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-6:-Bombeando-bits)
 * [Tutorial 7: Manipulando Bits: Puerta NOT](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-7:-Manipulando-bits.-Puerta-NOT)
@@ -371,6 +372,7 @@ Si no has podido asistir al taller, en estos enlaces encontrarás ejemplos e inf
 * [Tutorial 13: Periféricos: LEDs externos y zumbadores](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-13:-Perif%C3%A9ricos:-Leds-externos-y-zumbadores)
 * [Tutorial 16: Sensores de infrarrojos (IR)](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-16:-Sensores-de-Infrarrojos-(IR))
 * [Tutorial 18: Bloques con parámetros](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-18:-Bloques-con-par%C3%A1metros)
+
 
 ## Notas sobre el taller
 
