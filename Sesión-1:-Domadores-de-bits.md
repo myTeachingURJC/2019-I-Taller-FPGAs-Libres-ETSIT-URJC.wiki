@@ -225,6 +225,18 @@ Para que las cosas se **muevan solas**, hay que **bombear bits**. Hasta ahora es
 * ¡Ojo! Es un parámetro! Es constante. Una vez sintetizado y cargado queda fijado  
 * Cambiamos la frecuencia a 2Hz, 4Hz... para probar
 
+## EXPERIMENTANDO con la Frecuencia
+
+Con los elementos que ya tenemos, podemos experimentar con muchas cosas. Antes de introducir más elementos lógicos, para a hacer experimentos de variación de la frecuencia
+
+### Reto 16: Bajas frecuencias (< 1Hz)
+
+* Cuando trabajamos con frecuencias menores a 1Hz, hablamos del periodo (T) en segundos
+* Hacer un circuito con periodo 2:  1 segundo el LED encendido, y un segundo el LED apagado
+* Usamos el corazón con unidades de segundos
+
+
+
 
 ## Notas sobre el taller
 
