@@ -50,6 +50,7 @@
   * [Reto 15: Cambiando la frecuencia](#reto-15-cambiando-la-frecuencia)
 * [EXPERIMENTANDO con la frecuencia](#experimentando-con-la-frecuencia)
   * [Reto 16: Bajas frecuencias (<1Hz)](#reto-16-bajas-frecuencias--1hz)
+  * [Reto 17: Parpadeo a 1Hz y Baja frecuencia: Corazones en paralelo](#reto-17-parpadeo-a-1hz-y-baja-frecuencia-corazones-en-paralelos)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
