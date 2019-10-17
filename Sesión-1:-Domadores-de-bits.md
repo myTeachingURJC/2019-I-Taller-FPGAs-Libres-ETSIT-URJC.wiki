@@ -39,7 +39,7 @@
 * [Sensores de infrarrojos: IR](#sensores-de-infrarrojos-ir)
   * [Reto 8: Comprobando estado del IR en los LEDs](#reto-8-comprobando-estado-del-ir-en-los-leds)
   * [Reto 9: Sensor IR con Spiner y pulsadores](#reto-9-sensor-ir-con-spiner-y-pulsadores)
-  * [Reto 10: Sensor IR. LEDs en oposición](#reto-10-sensor-ir-leds-en-oposici%C3%B3n)
+  * [Reto 10: Sensor IR: LEDs en oposición](#reto-10-sensor-ir-leds-en-oposici%C3%B3n)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
