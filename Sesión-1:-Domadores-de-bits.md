@@ -44,6 +44,7 @@
   * [Retro 11: Activando zumbador con IR y Spiner](#reto-11-activando-zumbador-con-ir-y-spiner)
 * [Servos](#servos)
   * [Reto 12: Servobit a dos posiciones](#reto-12-servobit-servo-a-dos-posiciones)
+  * [Reto 13: Servobit activado por sensor IR](#reto-13-servobit-activado-por-sensor-ir)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
