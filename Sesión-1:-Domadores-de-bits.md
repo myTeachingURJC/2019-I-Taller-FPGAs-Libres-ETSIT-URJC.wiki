@@ -63,6 +63,7 @@
     * Ejercicio 24-2
   * [Reto 25: Ráfaga de pitidos](#reto-25-r%C3%A1faga-de-pitidos)
   * [Reto 26: Ráfaga de pitidos controlada con IR](#reto-26-r%C3%A1faga-de-pitidos-controlada-con-ir)  
+  * [Reto 27: Limpiaparabrisas con pulsador](#reto-27-limpiaparabrisas-controlador-con-pulsador)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
