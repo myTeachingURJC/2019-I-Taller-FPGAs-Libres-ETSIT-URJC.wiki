@@ -45,6 +45,7 @@
 * [Servos](#servos)
   * [Reto 12: Servobit a dos posiciones](#reto-12-servobit-servo-a-dos-posiciones)
   * [Reto 13: Servobit activado por sensor IR](#reto-13-servobit-activado-por-sensor-ir)
+* [Bombeo de bits](#bombeo-de-bits)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
