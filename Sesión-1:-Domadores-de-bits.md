@@ -161,6 +161,15 @@ Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 
 * Dar vueltas al spiner y apretar los pulsadores a la vez
 * El spiner nos sirve como una bomba de bits
 
+### Reto 10: Sensor IR: LEDs en oposición
+
+* El estado 0/1 del IR en vez de representarlo con un led encendido/apagado, vamos a usar 2 LEDs en oposición
+* Es lo mismo, pero se ven mejor los cambios
+
+## Zumbador
+
+### Reto 11: Activando zumbador con IR y spiner
+
 
 
 
