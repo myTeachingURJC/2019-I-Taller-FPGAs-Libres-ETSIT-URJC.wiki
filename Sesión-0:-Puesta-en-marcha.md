@@ -39,7 +39,7 @@
 | 7   | John	Amachi Cielo  | :heavy_check_mark: |  | | | |
 | 8   | Jhon Alejandro Delgado Lasprilla | :heavy_check_mark:  |  | | | |
 | 9   | David Santiago Medina Altamirano |:heavy_check_mark: | | | | |
-| 10  | Adrián Cabello Garrido | :heavy_check_mark: |  | | | |
+| 10  | Adrián Cabello Garrido | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|:heavy_check_mark: | |
 
 
 ## Material que debes traer
