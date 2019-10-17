@@ -42,6 +42,7 @@
   * [Reto 10: Sensor IR: LEDs en oposición](#reto-10-sensor-ir-leds-en-oposici%C3%B3n)
 * [Zumbador](#zumbador)
   * [Retro 11: Activando zumbador con IR y Spiner](#reto-11-activando-zumbador-con-ir-y-spiner)
+* [Servos](#servos)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
