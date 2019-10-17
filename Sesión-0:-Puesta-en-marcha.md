@@ -33,9 +33,9 @@
 | 1   | Javier De La Canóniga Carbajo | :heavy_check_mark: |  | | | |
 | 2   | Ignacio Cruz de la Haza | :heavy_check_mark:  |  | | | |
 | 3   | Sergio Valenzuela Velasco | :heavy_check_mark: | | | | |
-| 4   | Fernando González Ramos | :heavy_check_mark: |  | | | |
+| 4   | Fernando González Ramos | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark:| |
 | 5   | Vidal	Perez Bohoyo  | :heavy_check_mark: |  | | | |
-| 6   | Iván	López Broceño | :heavy_check_mark: |  | | | |
+| 6   | Iván	López Broceño | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark:| |
 | 7   | John	Amachi Cielo  | :heavy_check_mark: |  | | | |
 | 8   | Jhon Alejandro Delgado Lasprilla | :heavy_check_mark:  |  | | | |
 | 9   | David Santiago Medina Altamirano |:heavy_check_mark: | | | | |
