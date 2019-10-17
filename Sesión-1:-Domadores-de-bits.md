@@ -50,7 +50,7 @@
   * [Reto 15: Cambiando la frecuencia](#reto-15-cambiando-la-frecuencia)
 * [EXPERIMENTANDO con la frecuencia](#experimentando-con-la-frecuencia)
   * [Reto 16: Bajas frecuencias (<1Hz)](#reto-16-bajas-frecuencias--1hz)
-  * [Reto 17: Parpadeo a 1Hz y Baja frecuencia: Corazones en paralelo](#reto-17-parpadeo-a-1hz-y-baja-frecuencia-corazones-en-paralelos)
+  * [Reto 17: Parpadeo a 1Hz y Baja frecuencia: Corazones en paralelo](#reto-17-parpadeo-a-1hz-y-baja-frecuencia-corazones-en-paralelo)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
@@ -250,7 +250,7 @@ Con los elementos que ya tenemos, podemos experimentar con muchas cosas. Antes d
 * Hacer un circuito con periodo 2:  1 segundo el LED encendido, y un segundo el LED apagado
 * Usamos el corazón con unidades de segundos
 
-### Reto 17: Parpadeo a 1Hz y Baja frecuencia: Corazones en paralelos
+### Reto 17: Parpadeo a 1Hz y Baja frecuencia: Corazones en paralelo
 
 * Esto es hardware, las cosas van en paralelo. Coloquemos dos corazones, uno en Hz y otro en segundos. Van en paralelo  
 * Nuestro LED parpadean a 1Hz será nuestra referencia
