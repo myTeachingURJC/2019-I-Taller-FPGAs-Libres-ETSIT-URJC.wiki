@@ -347,7 +347,7 @@ Los bits los combinamos mediante puertas lógicas. Vamos a aprender la primera: 
 
 ## RETO FINAL DE LA SESIÓN
 
-* **Alarma de sustracción de un objeto**, mejorada:  Un **sensor de IR** velará por un objeto, para que nadie se lo lleve. Si en algún momento se retira el objeto, deberá **sonar una alarma acústica** que consiste en una **ráfaga** de pitidos de **2Khz**, alternada con silencios, a la frecuencia de **10Hz**. Además, al sustraerse el objeto, un **servo** oscilará de un lado a otro. En todo momento, habrá **dos leds** parpadeando alternativamente, a la frecuencia de 2Hz, que están avisando de que la alarma está activada
+* **Alarma de sustracción de un objeto**, mejorada:  Un **sensor de IR** velará por un objeto, para que nadie se lo lleve. Si en algún momento se retira el objeto, deberá **sonar una alarma acústica** que consiste en una **ráfaga** de pitidos de **2Khz**, alternada con silencios, a la frecuencia de **10Hz**. Además, al sustraerse el objeto, un **servo** oscilará de un lado a otro, a la frecuencia de 1Hz. En todo momento, habrá **dos leds** parpadeando alternativamente, a la frecuencia de 2Hz, que están avisando de que la alarma está activada
 
 
 ## Notas sobre el taller
