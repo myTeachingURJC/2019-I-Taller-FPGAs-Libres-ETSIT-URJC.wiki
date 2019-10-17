@@ -57,6 +57,7 @@
   * [Reto 21: 8 LEDs parpadeando en paralelo a diferentes frecuencias](#reto-21-8-leds-parpadeando-en-paralelo-a-diferentes-frecuencias)
   * [Reto 22: 8 LEDs parpadeantes, zumbador y Servos en paralelo](#reto-22-8-leds-parpadeantes-zumbador-y-servo-en-paralelo)
 * [Habilitando/deshabilitando circuitos: Puerta AND](#habilitandodeshabilitando-circuitos-puerta-and)
+  * [Reto 23: Dos pulsadores y un LED](#reto-23-dos-pulsadores-y-un-led)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
