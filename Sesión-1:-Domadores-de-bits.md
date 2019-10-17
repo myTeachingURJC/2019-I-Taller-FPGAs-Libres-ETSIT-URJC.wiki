@@ -170,7 +170,27 @@ Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 
 
 ### Reto 11: Activando zumbador con IR y spiner
 
+* Conectamos el Sensor IR directamente al zumbador
+* Al cambiar el estado del sensor escuchamos un "click" muy bajito, apenas audible: Es el movimiento de la membrana del zumbador
+* Con el spiner podemos generar una señal cuadrada de mayor frecuencia: nos permite oir un tono, aunque muy muy grave
+* Necesitamos bombear bits a mayor frecuencia para escuchar pitidos más agudos. Lo haremos más adelante
 
+## Servos
+
+### Reto 12: ServoBit: servo a dos posiciones
+
+* Conectar un servo Futaba 3003 o compatible
+* Colocar el elemento Servobit-90: Un servo que va a dos posiciones, según su bit de entrada
+* Conectarlo a un pulsador
+* Tiene un comportamiento combinacional, definido por esta tabla de verdad:
+
+| Entrada | Servo      |
+|---------|------------|
+|   0     | Posición 1 |
+|   1     | Posición 2 |
+
+* El componente servoBit internamente tiene componentes más avanzados (que no hemos visto todavía) y que necesitan de la entrada del **reloj del sistema**. Es el cuadrado superior izquierdo que se encuentra en el componente. Está conectado al reloj del sistema, que es de **12Mhz**
+* Jugar con el circuito. Observar que mientras se juega con el servo, el spiner y resto de componentes de los circuitos anteriores siguen funcionando: TODO VA EN PARALELO
 
 
 
