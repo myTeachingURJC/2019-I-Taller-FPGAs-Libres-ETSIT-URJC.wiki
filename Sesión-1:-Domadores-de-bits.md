@@ -37,6 +37,7 @@
   * [Reto 7: Dos LEDs en oposición de fase](#reto-7-dos-leds-en-oposici%C3%B3n-de-fase)
     * Ejercicio 7-1
 * [Sensores de infrarrojos: IR](#sensores-de-infrarrojos-ir)
+  * [Reto 8: Comprobando estado del IR en los LEDs](#reto-8-comprobando-estado-del-ir-en-los-leds)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
