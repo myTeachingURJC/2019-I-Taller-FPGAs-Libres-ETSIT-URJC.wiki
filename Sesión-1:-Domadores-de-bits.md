@@ -48,7 +48,7 @@
 * [Bombeo de bits](#bombeo-de-bits)
   * [Reto 14: Bombeando bits al LEDs: Parpadeo](#reto-14-bombeando-bits-al-led-parpadeo)
   * [Reto 15: Cambiando la frecuencia](#reto-15-cambiando-la-frecuencia)
-* [Experimentando con al frecuencia](#experimentando-con-la-frecuencia)
+* [EXPERIMENTANDO con la frecuencia](#experimentando-con-la-frecuencia)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
