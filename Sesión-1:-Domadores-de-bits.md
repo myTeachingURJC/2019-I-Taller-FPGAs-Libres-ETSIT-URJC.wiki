@@ -43,10 +43,12 @@ El contenido de esta documentación es sólo el **Guión** que iremos siguiendo
 
 ## Material
 
+Este es el material que **usaremos**, y que te **prestaremos** (aunque spiners sólo tenemos 3, que habrá que compartir entre todos)
+
 * Placa FPGA Icezum Alhambra
 * Sensor de Infrarrojos (IR)
 * Zumbador
-* Servos
+* Servo Futaba 3003
 * Potenciómetro
 * Sensor de Luz (LDR)
 * Spiner
