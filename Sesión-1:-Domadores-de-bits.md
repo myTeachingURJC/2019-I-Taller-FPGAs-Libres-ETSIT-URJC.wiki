@@ -84,6 +84,8 @@ El contenido de esta documentación es sólo el **Guión** que iremos siguiendo
 
 Este es el material que **usaremos**, y que te **prestaremos** (aunque spiners sólo tenemos 3, que habrá que compartir entre todos)
 
+![](https://github.com/myTeachingURJC/2019-I-Taller-FPGAs-Libres-ETSIT-URJC/raw/master/wiki/Sesion-1/images/Material.jpg)
+
 * Placa FPGA Icezum Alhambra
 * Sensor de Infrarrojos (IR)
 * Zumbador
