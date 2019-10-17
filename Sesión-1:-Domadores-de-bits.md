@@ -61,6 +61,7 @@
   * [Reto 24: Tiembre](#reto-24-timbre)
     * Ejercicio 24-1
     * Ejercicio 24-2
+  * [Reto 25: Ráfaga de pitidos](#reto-25-r%C3%A1faga-de-pitidos)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
