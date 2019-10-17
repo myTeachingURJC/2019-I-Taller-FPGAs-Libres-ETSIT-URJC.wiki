@@ -322,6 +322,7 @@ Los bits los combinamos mediante puertas lógicas. Vamos a aprender la primera: 
 * **Ejercicio 24-1**: Alarma de presencia: Colocar el sensor de IR y hacer que cuando detecte algo, el sistema pite
 * Este mismo circuito nos sirve como tam-tam electrónico: generar pitidos con las manos :smile: 
 * Pero también nos sirve para poner el spiner.... y "escuchar" la velocidad a la que se mueve...
+* Este también es el principio de funcionamiento de un enconder, que permite conocer la posición y la velocidad de un motor
 
 ## Notas sobre el taller
 
