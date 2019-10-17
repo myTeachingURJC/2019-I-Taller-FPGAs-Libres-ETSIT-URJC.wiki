@@ -203,7 +203,8 @@ Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 
 * La posición la determina el estado del sensor IR
 * Es un circuito combinacional: Sólo se preocupa del presente. No recuerda nada del pasado (no tiene memoria)
 * Ejemplo de la barrera que se levanta al detectar presencia
-
+* **Experimento**: Conectar la salida del servo al zumbador
+* **Experimento**: Conectar la salida del servo al LED: cambio de intensidad
 
 
 
