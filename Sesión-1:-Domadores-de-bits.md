@@ -60,6 +60,7 @@
   * [Reto 23: Dos pulsadores y un LED](#reto-23-dos-pulsadores-y-un-led)
   * [Reto 24: Tiembre](#reto-24-timbre)
     * Ejercicio 24-1
+    * Ejercicio 24-2
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
