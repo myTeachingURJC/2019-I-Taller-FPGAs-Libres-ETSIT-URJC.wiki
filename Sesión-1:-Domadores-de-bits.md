@@ -6,6 +6,7 @@
 * **Lugar**: L3-104
 * **Horario**: 16h-18h
 * **Actividades**: Practicar. Practicar. Practicar
+* **Icestudio**: 0.5-nightly
 * **Objetivos**: 
   * Domar a los bits, para que hagan lo que nosotros queremos
   * Entrada/salida de bits
