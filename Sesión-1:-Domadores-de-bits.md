@@ -205,7 +205,7 @@ Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 
 * Ejemplo de la barrera que se levanta al detectar presencia
 * **Experimento**: Conectar la salida del servo al zumbador
 * **Experimento**: Conectar la salida del servo al LED: cambio de intensidad
-
+* **Experimento**: Ruleta Si/No con el spiner
 
 
 ## Notas sobre el taller
