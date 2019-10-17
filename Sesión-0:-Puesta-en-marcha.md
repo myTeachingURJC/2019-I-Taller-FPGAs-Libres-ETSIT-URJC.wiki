@@ -28,18 +28,18 @@
 
 ## Listado de inscritos al taller
 
-| Num | Nombre | Placa :heavy_check_mark:| Recogida |
-|-----|--------|-----------------|-----------|
-| 1   | Javier De La Canóniga Carbajo | :heavy_check_mark: |  |
-| 2   | Ignacio Cruz de la Haza | :heavy_check_mark:  |  |
-| 3   | Sergio Valenzuela Velasco | :heavy_check_mark: | |
-| 4   | Fernando González Ramos | :heavy_check_mark: |  |
-| 5   | Vidal	Perez Bohoyo  | :heavy_check_mark: |  |
-| 6   | Iván	López Broceño | :heavy_check_mark: |  |
-| 7   | John	Amachi Cielo  |  |  |
-| 8   | Jhon Alejandro Delgado Lasprilla | :heavy_check_mark:  |  |
-| 9   | David Santiago Medina Altamirano |:heavy_check_mark: | |
-| 10  | Adrián Cabello Garrido | :heavy_check_mark: |  |
+| Num | Nombre | Placa | Servo | IR | Zumbador | Recogida |
+|-----|--------|-------|-------|----|----------|----------|
+| 1   | Javier De La Canóniga Carbajo | :heavy_check_mark: |  | | | |
+| 2   | Ignacio Cruz de la Haza | :heavy_check_mark:  |  | | | |
+| 3   | Sergio Valenzuela Velasco | :heavy_check_mark: | | | | |
+| 4   | Fernando González Ramos | :heavy_check_mark: |  | | | |
+| 5   | Vidal	Perez Bohoyo  | :heavy_check_mark: |  | | | |
+| 6   | Iván	López Broceño | :heavy_check_mark: |  | | | |
+| 7   | John	Amachi Cielo  | :heavy_check_mark: |  | | | |
+| 8   | Jhon Alejandro Delgado Lasprilla | :heavy_check_mark:  |  | | | |
+| 9   | David Santiago Medina Altamirano |:heavy_check_mark: | | | | |
+| 10  | Adrián Cabello Garrido | :heavy_check_mark: |  | | | |
 
 
 ## Material que debes traer
