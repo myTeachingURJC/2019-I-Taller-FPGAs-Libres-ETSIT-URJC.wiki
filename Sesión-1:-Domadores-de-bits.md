@@ -31,6 +31,7 @@
   * [Reto 4: Pulsador controlando un LED](#reto-4-pulsador-controlando-un-led)
   * [Reto 5: Dos pulsadores controlando un LED cada uno](#reto-5-dos-pulsadores-controlando-un-led-cada-uno)
     * Ejercicio 5-1
+* [Modificando un bit: NOT](#modificando-un-bit-not)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
