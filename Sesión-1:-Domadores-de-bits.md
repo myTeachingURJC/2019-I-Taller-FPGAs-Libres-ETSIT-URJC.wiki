@@ -298,6 +298,30 @@ Con los elementos que ya tenemos, podemos experimentar con muchas cosas. Antes d
 
 ## Habilitando/Deshabilitando circuitos: PUERTA AND
 
+Los bits los combinamos mediante puertas lógicas. Vamos a aprender la primera: puerta AND
+
+### Reto 23: Dos pulsadores y un LED
+
+* Colocamos una puerta AND. En sus entradas ponemos los dos pulsadores SW1 y SW2. A su salida un LED
+* Aprieta los pulsadores y mira lo que ocurre
+* Su comportamiento se describe mediante esta tabla de verdad:
+
+| SW1 | SW2 | LED |
+|-----|-----|-----|
+|  0  |  0  | Apagado |
+|  0  |  1  | Apagado |
+|  1  |  0  | Apagado |
+|  1  |  1  | Encendido |
+
+* El LED se enciende si está apretado SW1 Y lo está también SW2. En el resto de casos el LED está apagado
+
+### Reto 24: Timbre
+
+* ¿y para qué nos sirve una AND? Pues para hacer que una señal digital PASE O NO PASE según lo que le diga otra señal digital. Es decir, la AND nos permite CONTROLAR Digitalmente el ENCENDIDO de algo. ¡ES UN INTERRUPTOR DIGITAL!
+* Al apretar el botón, la señal de sonido pasa al zumbador. Cuando el botón NO está apretado, NO pasa
+* **Ejercicio 24-1**: Alarma de presencia: Colocar el sensor de IR y hacer que cuando detecte algo, el sistema pite
+
+
 
 
 ## Notas sobre el taller
