@@ -209,6 +209,14 @@ Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 
 * **Experimento**: Conectar la salida del servo al LED: cambio de intensidad
 * **Experimento**: Ruleta Si/No con el spiner
 
+## Bombeo de Bits
+
+Para que las cosas se **muevan solas**, hay que **bombear bits**. Hasta ahora este bombeo lo hacíamos desde fuentes externas: un pulsador, el IR, el IR + spiner, etc...
+
+### Reto 14: Bombeando bits al LED: Parpadeo
+
+
+
 
 ## Notas sobre el taller
 
