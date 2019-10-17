@@ -56,6 +56,7 @@
   * [Reto 20: Escuchando tono de 60Hz: Pasando al sentido del oído](#reto-20-escuchando-tono-de-60hz-pasando-al-sentido-del-o%C3%ADdo)
   * [Reto 21: 8 LEDs parpadeando en paralelo a diferentes frecuencias](#reto-21-8-leds-parpadeando-en-paralelo-a-diferentes-frecuencias)
   * [Reto 22: 8 LEDs parpadeantes, zumbador y Servos en paralelo](#reto-22-8-leds-parpadeantes-zumbador-y-servo-en-paralelo)
+* [Habilitando/deshabilitando circuitos: Puerta AND](#habilitandodeshabilitando-circuitos-puerta-and)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
