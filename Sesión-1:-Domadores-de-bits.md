@@ -261,6 +261,7 @@ Con los elementos que ya tenemos, podemos experimentar con muchas cosas. Antes d
 * Corazón a 1Hz haciendo parpadear el LED7: Referencia
 * Corazón de 4 segundos moviendo un servo en paralelo
 * Probar con otros periodos
+* Limpiaparabrisas :-)
 
 ### Reto 19: Parpadeo de un LED: Subiendo la frecuencia a 20Hz
 
@@ -269,6 +270,7 @@ Con los elementos que ya tenemos, podemos experimentar con muchas cosas. Antes d
 * Subir la frecuencia del segundo LED: 2, 4, 10... hasta 20Hz
 * Seguir subiendo: 30, 40, 50, 60... ¿Qué ocurre? ¿Por qué deja de parpadear el LED?
 * En realidad el LED sí que parpadea... pero.... ¡NO LO VEMOS! Hemos alcanzado la frecuencia máxima del ojo humano: unos 60Hz. A patir de esas frecuencias no notamos los parpadeos y cambios, y nos da la sensación de continuidad. Esa es en lo que se basan las pantallas y dispositivos electrónicos que nos muestran información
+* ¿Y qué pasa con los **sistemas mecánicos**? Conectar un servo, que se mueva a 1Hz. Y subir la frecuencia...
 
 ### Reto 20: Escuchando tono de 60Hz. Pasando al sentido del oído 
 
