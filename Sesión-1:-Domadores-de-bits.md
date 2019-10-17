@@ -9,10 +9,12 @@
 * **Objetivos**: 
   * Domar a los bits, para que hagan lo que nosotros queremos
   * Entrada/salida de bits
-  * Manipulación y combinaciones de bits: puertas lógicas
   * Cables
+  * Manipulación: Inversión de bits: Puerta NOT
+  * Habilitación de circuitos: Puerta AND
   * Sensores de IR
   * Servos y zumbadores
+  * Bombeo de bits
    
 ## Índice
 
