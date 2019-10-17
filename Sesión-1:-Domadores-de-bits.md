@@ -276,8 +276,19 @@ Con los elementos que ya tenemos, podemos experimentar con muchas cosas. Antes d
 
 * A partir de 50hz-60hz nuestro ojo todo lo verá igual. Ya no distinguimos
 * ¿Qué pasa con el oido? Vamos a "escuchar" esa frecuencia de 50Hz por el zumbador
+* Cuando te canses del pitido, usa el interruptor rojo para quitar la alimentación de los periféricos y que no suene (¡¡pero luego NO te olvides de activarlo en los siguientes ejemplos!!) :smile: 
+* Sube la frecuencia... 100, 200, 500, 1000.... ¡Mola! ¿Hasta cuanto llega?
+* A partir de 20KHz no se escucha nada (bueno, los perros sí) :smile: 
 
+### Reto 21: 8 LEDs parpadeando en paralelo, a diferentes frecuencias
 
+* ¡El hardware va en paralelo! Conecta los 8 LEDs a 8 corazones, con frecuencias diferentes
+* Prueba por ejemplo las frecuencias 5,6,7,8,9,10,11,12
+* Juega con otras....
+
+## Reto 22: 8 LEDs parpadeantes, zumbador y servo en paralelo
+
+* Al circuito anterior añadimos un pitido en el zumbador (1Khz), y el movimiento del servo (T=2 seg)
 
 
 
