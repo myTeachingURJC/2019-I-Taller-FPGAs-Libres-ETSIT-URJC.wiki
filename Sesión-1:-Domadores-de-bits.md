@@ -21,6 +21,7 @@
 
 
 * [Introducción](#introducci%C3%B3n)
+* [Material](#material)
 * [Cables y LEDs](#cables-y-leds)
   * [Reto 1: Encender un LED](#reto-1-encender-un-led)
     * [Explorando el ejemplo](#explorando-el-ejemplo)
