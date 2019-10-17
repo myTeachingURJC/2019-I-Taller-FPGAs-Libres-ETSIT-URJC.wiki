@@ -32,6 +32,7 @@
   * [Reto 5: Dos pulsadores controlando un LED cada uno](#reto-5-dos-pulsadores-controlando-un-led-cada-uno)
     * Ejercicio 5-1
 * [Modificando un bit: NOT](#modificando-un-bit-not)
+  * [Reto 6: Pulsador invertido](#reto-6-pulsador-invertido)
 * TODO
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
