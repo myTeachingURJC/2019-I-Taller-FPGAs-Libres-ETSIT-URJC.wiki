@@ -37,7 +37,8 @@ Este es el material que **usaremos**, y que te **prestaremos**
 ## Puerta OR
 
 ### Reto 1: Encendiendo un LED con dos pulsadores
-
+* Funcionamiento de la puerta OR
+* LEDs parpadeando alternativa en paralelo con la puerta OR. Esto es hardware. Las cosas van en paralelo sin problemas
 
 
 
