@@ -42,7 +42,12 @@ Este es el material que **usaremos**, y que te **prestaremos**
 * Funcionamiento de la puerta OR
 * LEDs parpadeando alternativa en paralelo con la puerta OR. Esto es hardware. Las cosas van en paralelo sin problemas
 
+### Reto 2: Barrera de acceso con IR y pulsador
 
+* El servo levanta una barrera cuando detecta el IR o bien manualmente al apretar un botón
+* **Ejercicio 2-1**: Hacer que se levante también al apretar cualquier de los 2 botones y que se active el IR
+
+## Multiplexores
 
 ## Recursos
 
