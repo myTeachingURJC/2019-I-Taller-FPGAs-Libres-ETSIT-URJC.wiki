@@ -52,7 +52,7 @@ Este es el material que **usaremos**, y que te **prestaremos**
 
 ## Multiplexores
 
-Los multiplexores son componentes combinacionales importantísimos. Nos permiten seleccionar qué canal de datos llevar a la salida. Se usan cuando hay varias fuentes de datos, pero un único dispositivo donde mostrarlas. No se pueden mostrar todas las a la vez: hay que seleccionar en cada momento cuál se muestra
+Los **multiplexores** son componentes **combinacionales importantísimos**. Nos permiten **seleccionar** qué canal de datos llevar a la salida. Se usan cuando hay **varias fuentes de datos**, pero un único dispositivo donde mostrarlas. No se pueden mostrar todas las a la vez: hay que seleccionar en cada momento cuál se muestra
 
 ### Reto 3: Dos LEDs parpadeando a diferentes frecuencias
 
