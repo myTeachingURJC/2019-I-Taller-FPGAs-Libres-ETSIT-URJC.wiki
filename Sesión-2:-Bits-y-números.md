@@ -14,6 +14,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Material](#material)
+* [Puerta OR](#puerta-or)
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
