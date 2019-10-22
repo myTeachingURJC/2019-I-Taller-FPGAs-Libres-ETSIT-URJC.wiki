@@ -92,8 +92,6 @@ Este es el material que **usaremos**, y que te **prestaremos** (aunque spiners s
 * Sensor de Infrarrojos (IR)
 * Zumbador
 * Servo Futaba 3003
-* Potenciómetro
-* Sensor de Luz (LDR)
 * Spiner
 
 ## Cables y LEDs
