@@ -16,6 +16,8 @@
 * [Material](#material)
 * [Puerta OR](#puerta-or)
   * [Reto 1: Encendiendo un LED con dos pulsadores](#reto-1-encendiendo-un-led-con-dos-pulsadores)
+  * [Reto 2: Barrera de acceso con IR y pulsador](#reto-2-barrera-de-acceso-con-ir-y-pulsador)
+    * Ejercicio 2-1
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
