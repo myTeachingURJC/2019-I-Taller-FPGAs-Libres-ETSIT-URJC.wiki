@@ -15,6 +15,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Material](#material)
 * [Puerta OR](#puerta-or)
+  * [Reto 1: Encendiendo un LED con dos pulsadores](#reto-1-encendiendo-un-led-con-dos-pulsadores)
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
