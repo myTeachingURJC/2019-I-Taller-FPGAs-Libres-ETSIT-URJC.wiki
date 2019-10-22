@@ -52,6 +52,15 @@ Este es el material que **usaremos**, y que te **prestaremos**
 
 ## Multiplexores
 
+Los multiplexores son componentes combinacionales importantísimos. Nos permiten seleccionar qué canal de datos llevar a la salida. Se usan cuando hay varias fuentes de datos, pero un único dispositivo donde mostrarlas. No se pueden mostrar todas las a la vez: hay que seleccionar en cada momento cuál se muestra
+
+### Reto 3: Dos LEDs parpadeando a diferentes frecuencias
+
+* Circuito preliminar para entender el multiplexor
+* Dos canales de datos: Bombeo lento de bits (parpadeo lento) y Bombeo rápido (parpadeo rápido)
+
+
+
 ## Recursos
 
 Si no has podido asistir al taller, en estos enlaces encontrarás ejemplos e información sobre lo que hemos hecho en esta sesión del taller:
