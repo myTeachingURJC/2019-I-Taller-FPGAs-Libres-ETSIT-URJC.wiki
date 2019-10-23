@@ -109,19 +109,28 @@ En los circuitos digitales trabajamos con **bits**. En vez de usar bits aislados
 * Usar por ejemplo los números: 0xAA y 0x55
 * Probar con el IR en vez de con el botón
 
-#### Reto 10: Secuencia de dos estados en los LEDs
+### Reto 10: Secuencia de dos estados en los LEDs
 
 * La secuencia la determinan los dos números de la entrada del mul
 * La selección la realiza un corazón
 
+### Reto 11: Secuencia de dos estados en el brillo en los LEDs
+
+* Variar el brillo de los LEDs entre 100 y 10: Componente LED/08-bits/Brillo-8
+
+## Fuentes de números
+
+Para trabajar con números necesitamos **componentes** que nos devuelvan números. En los ejemplos anteriores hemos usado números constantes como fuentes
+
+### Reto 12: Recepción Serie de números
+
+* Mostrar los números recibidos por el puerto serie en los LEDs
+
 TODO
 
-* Multiplexor de 2:1 de 8 bits
-* Secuencia de dos estados en los LEDs
 * Separadores/agregadores de BUS
 * Fuente de datos: puerto serie
 * Conexión a servo?
-* Nivel de brillo de los LEDS?
 * Potenciómetro
 * Sensor de luz
 * Comparadores
