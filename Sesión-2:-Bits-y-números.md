@@ -85,6 +85,30 @@ Los **multiplexores** son componentes **combinacionales importantísimos**. Nos 
 * **Ejercicio 6-1**: Usando un IR, convertir el circuito en una alarma que se activa al detectar la presencia de alguien
 * **Ejercicio 6-2**: Convertir el sistema en un sistema de vigilancia de un objeto. Si alguien lo sustrae, salta la alarma
 
+## Buses y números
+
+En los circuitos digitales trabajamos con **bits**. En vez de usar bits aislados los podemos **agrupar** para formar **números**. Están formados por varios bits, pero los tratamos como un único número. Para transportarlos de una parte del circuito a otra, usamos los BUSES
+
+### Reto 7: Mostrando un número binario en los LEDs
+
+* Vamos a sacar por los LEDs el número 170 (0xAA en hexadecimal). Este número en binario es 10101010. En vez de trabajar con bits aislados, lo trabamos como un único elemento, que se transporta por un cable de bus
+* Para agrupar los LEDs en un grupo de 8 bits, usamos el prefijo [7:0] al definir el nombre del puerto de salida
+* Tiramos un cable normal, pero ahora saldrá más gordo: Es un bus de 8 bits
+  
+
+TODO
+
+## Circuitos combinacioanles: Tablas
+
+Los **circuitos combinacionales** quedan totalmente definidos mediante tablas de verdad. Y sólo trabajan en el presente. No saben nada de lo que ha ocurrido en el pasado
+
+### Reto x: Tabla de verdad de 2 entradas y 1 salida
+
+* Las tablas las definimos 
+
+### TODO
+* Ejemplos del uso de tablas: circuitos combinacionales  
+* Buses y números  
 
 ## Recursos
 
