@@ -36,6 +36,7 @@
 * [Fuentes de números](#fuentes-de-n%C3%BAmeros)  
   * [Reto 12: Recepción serie de números](#reto-12-recepci%C3%B3n-serie-de-n%C3%BAmeros)  
   * [Reto 13: Establecer nivel de brillo desde el PC](#reto-13-establecer-nivel-brillo-desde-pc)  
+  * [Reto 14: Lectura del potenciómetro](#reto-14-lectura-del-potenci%C3%B3metro)  
 TODO
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
