@@ -141,6 +141,22 @@ Para trabajar con números necesitamos **componentes** que nos devuelvan número
 * En la Icezum Alhambra hay un conversors A/D fuera de la FPGA, conectada por el bus I2C
 * Podemos leer un valor analógico, de 8bits (0 - 255)
 * Conectar el potenciómetro a los LEDs
+* ¡OJO! Bug en icestudio 0.5 al establecer la señal ADC-SCL: Poner otro valor cualquiera primero y luego adc-scl
+
+### Reto 15: Establecer el brillo con el potenciómetro
+
+* Modificar el brillo de todos los LEDs con el potenciómetro
+
+## Operaciones con números
+
+Los circuitos digitales realizan operaciones con números: sumas, restas, comparaciones, etc...
+
+### Reto 16: Detección de un número
+
+* Circuito que pita cuando el número recibido por el puerto serie es uno concreto: por ejemplo el 123
+* Ejercicio 16-1: Modificarlo para pite al recibirlo del potenciómetro, en vez del puerto serie
+
+
 
 TODO
 
