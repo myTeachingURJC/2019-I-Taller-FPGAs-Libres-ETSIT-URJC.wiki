@@ -8,7 +8,13 @@
 * **Actividades**: Practicar. Practicar. Practicar
 * **Icestudio**: 0.5-nightly
 * **Objetivos**: 
-  * TODO
+  * Puertas lógicas
+  * Multiplexores
+  * Decodificadores
+  * Transporte de números en buses
+  * Recepción serie de números
+  * Lectura de valores analógicos
+  * Operaciones simples con números: Comparaciones
    
 ## Índice
 
