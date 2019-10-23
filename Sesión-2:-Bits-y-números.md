@@ -43,6 +43,7 @@
     * Ejercicio 16-1
   * [Reto 17: Pitido controlado desde el teclado del PC](#reto-17-pitido-controlado-desde-el-teclado-del-pc)  
   * [Reto 18: Cuantización del potenciómetro en 8 niveles](#reto-18-cuantizaci%C3%B3n-del-potenci%C3%B3metro-en-8-niveles)  
+  * [Reto 19: Pitar cuando potenciómetro alcance nivel 4](#reto-19-pitar-cuando-potenci%C3%B3metro-alcance-nivel-4)
 TODO
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
