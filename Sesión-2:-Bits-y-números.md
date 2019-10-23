@@ -38,6 +38,7 @@
   * [Reto 13: Establecer nivel de brillo desde el PC](#reto-13-establecer-nivel-brillo-desde-pc)  
   * [Reto 14: Lectura del potenciómetro](#reto-14-lectura-del-potenci%C3%B3metro)  
   * [Reto 15: Establecer el brillo con el potenciómetro](#reto-15-establecer-el-brillo-con-el-potenci%C3%B3metro)  
+* [Operaciones con números](#operaciones-con-n%C3%BAmeros)  
 TODO
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
