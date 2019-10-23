@@ -97,10 +97,25 @@ En los circuitos digitales trabajamos con **bits**. En vez de usar bits aislados
 * Para agrupar los LEDs en un **grupo de 8 bits**, usamos el prefijo **[7:0]** al definir el nombre del puerto de salida
 * Tiramos un cable normal, pero ahora saldrá más gordo: Es un bus de 8 bits
 
-  
+### Reto 8: Mostrando un número k definido con parámetro
+
+* Con el parámetro establecemos el número que queramos
+* Por defecto la base es decimal, pero se puede utilizar binario o hexadecimal
+  * Ej. 'hFF, 'b1111_1111
+
+### Reto 9: Multiplexado de dos números
+
+* Sacar por los LEDs un número u otro en función del pulsador. Multiplexor de 2:1 de 8 bits
+* Usar por ejemplo los números: 0xAA y 0x55
+* Probar con el IR en vez de con el botón
+
+#### Reto 10: Secuencia de dos estados en los LEDs
+
+* La secuencia la determinan los dos números de la entrada del mul
+* La selección la realiza un corazón
 
 TODO
-* Envío de una constante k paramétrica
+
 * Multiplexor de 2:1 de 8 bits
 * Secuencia de dos estados en los LEDs
 * Separadores/agregadores de BUS
