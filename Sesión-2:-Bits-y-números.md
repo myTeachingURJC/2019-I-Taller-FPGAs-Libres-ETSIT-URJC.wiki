@@ -93,8 +93,8 @@ En los circuitos digitales trabajamos con **bits**. En vez de usar bits aislados
 
 ### Reto 7: Mostrando un número en los LEDs
 
-* Vamos a sacar por los LEDs el número 170 (0xAA en hexadecimal). Este número en binario es 10101010. En vez de trabajar con bits aislados, lo trabamos como un único elemento, que se transporta por un cable de bus
-* Para agrupar los LEDs en un grupo de 8 bits, usamos el prefijo [7:0] al definir el nombre del puerto de salida
+* Vamos a sacar por los LEDs el **número 170** (0xAA en hexadecimal). Este número en binario es **10101010**. En vez de trabajar con bits aislados, lo trabamos como un único elemento, que se transporta por un cable de bus
+* Para agrupar los LEDs en un **grupo de 8 bits**, usamos el prefijo **[7:0]** al definir el nombre del puerto de salida
 * Tiramos un cable normal, pero ahora saldrá más gordo: Es un bus de 8 bits
   
 
