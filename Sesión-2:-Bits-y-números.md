@@ -24,6 +24,8 @@
     * Ejercicio 4-2
   * [Reto 5: Sirena de policía](#reto-5-sirena-de-polic%C3%ADa)  
   * [Reto 6: Sirena activada por pulsador](#reto-6-sirena-activada-por-pulsador)  
+    * Ejercicio 6-1
+    * Ejercicio 6-2
 TODO
 * [Multiplexores](#multiplexores)
 * [Recursos](#recursos)
