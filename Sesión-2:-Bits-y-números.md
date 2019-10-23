@@ -61,6 +61,10 @@ Los **multiplexores** son componentes **combinacionales importantísimos**. Nos 
 * Circuito preliminar para entender el multiplexor
 * Dos canales de datos: Bombeo lento de bits (parpadeo lento) y Bombeo rápido (parpadeo rápido)
 
+### Reto 4: Parpadeo de un LED a dos velocidades: Lento y rápido
+* Usando un mux 2:1 haremos que un LED parpadee a dos velocidades, según el estado del pulsador SW1  
+* (En paralelo dejamos los dos leds alternativos)  
+
 
 
 ## Recursos
