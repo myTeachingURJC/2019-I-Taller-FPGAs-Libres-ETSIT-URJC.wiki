@@ -64,6 +64,7 @@ Los **multiplexores** son componentes **combinacionales importantísimos**. Nos 
 ### Reto 4: Parpadeo de un LED a dos velocidades: Lento y rápido
 * Usando un mux 2:1 haremos que un LED parpadee a dos velocidades, según el estado del pulsador SW1  
 * (En paralelo dejamos los dos leds alternativos)  
+  * **Ejercicio 4-1**: Limpiaparabrisas a dos velocidades: Que el servo se mueve con periodo 2 segundos. Al apretar el pulsador que lo haga al doble: periodo de 1 seg (1 Hz)  
 
 
 
