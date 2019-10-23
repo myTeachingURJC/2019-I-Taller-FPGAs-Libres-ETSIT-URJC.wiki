@@ -198,18 +198,6 @@ Los circuitos digitales realizan operaciones con números: sumas, restas, compar
 
 TODO
 
-## Circuitos combinacionales: Tablas
-
-Los **circuitos combinacionales** quedan totalmente definidos mediante tablas de verdad. Y sólo trabajan en el presente. No saben nada de lo que ha ocurrido en el pasado
-
-### Reto x: Tabla de verdad de 2 entradas y 1 salida
-
-* Las tablas las definimos 
-
-### TODO
-* Ejemplos del uso de tablas: circuitos combinacionales  
-* Buses y números  
-
 ## Recursos
 
 Si no has podido asistir al taller, en estos enlaces encontrarás ejemplos e información sobre lo que hemos hecho en esta sesión del taller:
