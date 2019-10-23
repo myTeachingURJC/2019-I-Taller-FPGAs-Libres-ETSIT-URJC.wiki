@@ -156,13 +156,14 @@ Los circuitos digitales realizan operaciones con números: sumas, restas, compar
 * Circuito que pita cuando el número recibido por el puerto serie es uno concreto: por ejemplo el 123. El número recibido se saca por los LEDs, para comprobar que funciona bien...
 * Ejercicio 16-1: Modificarlo para pite al recibirlo del potenciómetro, en vez del puerto serie
 
+### Reto 17: Pitido controlado desde el teclado del PC
 
+* Cambiamos el códdigo para que pite al recibir el carácter '1' por el puerto serie
 
 TODO
 
 * Separadores/agregadores de BUS
 * Sensor de luz
-* Comparadores
 * Suma
 * Encriptación
 * Sirena on/off desde puerto serie
