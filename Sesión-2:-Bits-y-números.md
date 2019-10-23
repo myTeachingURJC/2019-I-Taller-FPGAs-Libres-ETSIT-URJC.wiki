@@ -130,13 +130,21 @@ Para trabajar con números necesitamos **componentes** que nos devuelvan número
 ### Reto 12: Recepción Serie de números
 
 * Mostrar los números recibidos por el puerto serie en los LEDs
+* Configurar las opciones correctas en el scriptcommunicator: Settings/Console
+
+### Reto 13: Establecer nivel brillo desde PC
+
+* Usar el numero recibido por el puerto serie como nivel de intensidad de brillo: 0 - 255
+
+### Reto 14: Lectura del potenciómetro
+
+* En la Icezum Alhambra hay un conversors A/D fuera de la FPGA, conectada por el bus I2C
+* Podemos leer un valor analógico, de 8bits (0 - 255)
+* Conectar el potenciómetro a los LEDs
 
 TODO
 
 * Separadores/agregadores de BUS
-* Fuente de datos: puerto serie
-* Conexión a servo?
-* Potenciómetro
 * Sensor de luz
 * Comparadores
 * Suma
