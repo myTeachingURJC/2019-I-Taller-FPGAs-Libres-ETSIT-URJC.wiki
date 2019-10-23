@@ -32,6 +32,7 @@
   * [Reto 8: Mostrando un número k definido con parámetro](#reto-8-mostrando-un-n%C3%BAmero-k-definido-con-par%C3%A1metro)  
   * [Reto 9: Multiplexado de dos números](#reto-9-multiplexado-de-dos-n%C3%BAmeros)  
   * [Reto 10: Secuencia de dos estados en los LEDs](#reto-10-secuencia-de-dos-estados-en-los-leds)  
+  * [Reto 11: Secuencia de dos estados en el brillo de los LEDs](#reto-11-secuencia-de-dos-estados-en-el-brillo-en-los-leds)  
 TODO
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
