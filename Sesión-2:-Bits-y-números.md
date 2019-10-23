@@ -171,7 +171,7 @@ Los circuitos digitales realizan operaciones con números: sumas, restas, compar
 * Ejercicio 17-1: Modificar el programa anterior para que al recibir la tecla '2' se cambie la posición del servo
 * NOTA: En el ejercicio 17-1, si se mueve el servo mientas pita, deja de pitar. Es un circuito combinacional... no recuerda. Ya veremos cómo hacer que SI recuerde
 
-### Reto 18: Separación del potenciómetro en 8 niveles
+### Reto 18: Cuantización del potenciómetro en 8 niveles
 
 * El conversor A/D es de 8 bits: representamos el valor del potenciómetro en 256 niveles
 * Si nos quedamos sólo con los 3 bits de mayor peso, detectamos sólo 8 niveles: el potenciómetro es menos sensible
