@@ -96,11 +96,23 @@ En los circuitos digitales trabajamos con **bits**. En vez de usar bits aislados
 * Vamos a sacar por los LEDs el **número 170** (0xAA en hexadecimal). Este número en binario es **10101010**. En vez de trabajar con bits aislados, lo trabamos como un único elemento, que se transporta por un cable de bus
 * Para agrupar los LEDs en un **grupo de 8 bits**, usamos el prefijo **[7:0]** al definir el nombre del puerto de salida
 * Tiramos un cable normal, pero ahora saldrá más gordo: Es un bus de 8 bits
+
   
 
 TODO
 * Envío de una constante k paramétrica
 * Multiplexor de 2:1 de 8 bits
+* Secuencia de dos estados en los LEDs
+* Separadores/agregadores de BUS
+* Fuente de datos: puerto serie
+* Conexión a servo?
+* Nivel de brillo de los LEDS?
+* Potenciómetro
+* Sensor de luz
+* Comparadores
+* Suma
+* Encriptación
+* Sirena on/off desde puerto serie
 
 ## Circuitos combinacionales: Tablas
 
