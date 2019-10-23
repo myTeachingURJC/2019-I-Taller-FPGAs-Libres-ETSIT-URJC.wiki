@@ -40,6 +40,8 @@
   * [Reto 15: Establecer el brillo con el potenciómetro](#reto-15-establecer-el-brillo-con-el-potenci%C3%B3metro)  
 * [Operaciones con números](#operaciones-con-n%C3%BAmeros)  
   * [Reto 16: Detección de un número](#reto-16-detecci%C3%B3n-de-un-n%C3%BAmero)  
+    * Ejercicio 16-1
+
 TODO
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
