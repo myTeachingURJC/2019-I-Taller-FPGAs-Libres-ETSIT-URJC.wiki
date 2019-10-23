@@ -22,7 +22,7 @@
   * [Reto 4: Parpadeo de un LED a dos velocidades: Lento y rápido](#reto-4-parpadeo-de-un-led-a-dos-velocidades-lento-y-r%C3%A1pido)  
     * Ejercicio 4-1
     * Ejercicio 4-2
-  * []
+  * [Reto 5: Sirena de policía](#reto-5-sirena-de-polic%C3%ADa)  
 TODO
 * [Multiplexores](#multiplexores)
 * [Recursos](#recursos)
