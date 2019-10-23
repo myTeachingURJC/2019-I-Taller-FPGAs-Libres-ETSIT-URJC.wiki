@@ -97,8 +97,10 @@ En los circuitos digitales trabajamos con **bits**. En vez de usar bits aislados
   
 
 TODO
+* Envío de una constante k paramétrica
+* Multiplexor de 2:1 de 8 bits
 
-## Circuitos combinacioanles: Tablas
+## Circuitos combinacionales: Tablas
 
 Los **circuitos combinacionales** quedan totalmente definidos mediante tablas de verdad. Y sólo trabajan en el presente. No saben nada de lo que ha ocurrido en el pasado
 
