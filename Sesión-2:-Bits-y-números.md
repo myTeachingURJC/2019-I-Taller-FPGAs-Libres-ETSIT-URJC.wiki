@@ -41,6 +41,7 @@
 * [Operaciones con números](#operaciones-con-n%C3%BAmeros)  
   * [Reto 16: Detección de un número](#reto-16-detecci%C3%B3n-de-un-n%C3%BAmero)  
     * Ejercicio 16-1
+  * [Reto 17: Pitido controlado desde el teclado del PC](#reto-17-pitido-controlado-desde-el-teclado-del-pc)  
 
 TODO
 * [Recursos](#recursos)
