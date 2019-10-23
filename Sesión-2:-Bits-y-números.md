@@ -175,7 +175,12 @@ Los circuitos digitales realizan operaciones con números: sumas, restas, compar
 
 ### Reto 20: Decodificador de 3 a 8 en LEDs
 
+* El decodificador activa uno y sólo unos de los 8 bits
 * Decodificar los 3 bits de mayor peso del potenciómetro (ejecicio anterio) para mostrar el nivel (0-7) en los LEDs
+
+### Reto 21: Nivel de Luz
+
+* Probar el circuito anterior conectando un sensor de luz en vez del potenciómetro
 
 ## Reto Final de Sesión
 
