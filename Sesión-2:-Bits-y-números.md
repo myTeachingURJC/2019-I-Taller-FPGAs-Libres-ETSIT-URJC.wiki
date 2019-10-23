@@ -173,11 +173,13 @@ Los circuitos digitales realizan operaciones con números: sumas, restas, compar
 
 * Ahora el ruido no afecta tanto: podemos conseguir que suene el zumbador cuando el potenciómetro vale 4 (es el nivel 128)
 
-TODO
+### Reto 20: Decodificador de 3 a 8 en LEDs
 
-* Sensor de luz
-* Suma
-* Encriptación
+* Decodificar los 3 bits de mayor peso del potenciómetro (ejecicio anterio) para mostrar el nivel (0-7) en los LEDs
+
+## Reto Final de Sesión
+
+TODO
 
 ## Circuitos combinacionales: Tablas
 
