@@ -18,6 +18,8 @@
   * [Reto 1: Encendiendo un LED con dos pulsadores](#reto-1-encendiendo-un-led-con-dos-pulsadores)
   * [Reto 2: Barrera de acceso con IR y pulsador](#reto-2-barrera-de-acceso-con-ir-y-pulsador)
     * Ejercicio 2-1
+  * [Reto 3: Dos LEDs parpadeando a diferentes frecuencias](#reto-3-dos-leds-parpadeando-a-diferentes-frecuencias)  
+TODO
 * [Multiplexores](#multiplexores)
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
