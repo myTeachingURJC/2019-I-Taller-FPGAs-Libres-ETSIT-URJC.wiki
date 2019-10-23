@@ -33,9 +33,9 @@
   * [Reto 9: Multiplexado de dos números](#reto-9-multiplexado-de-dos-n%C3%BAmeros)  
   * [Reto 10: Secuencia de dos estados en los LEDs](#reto-10-secuencia-de-dos-estados-en-los-leds)  
   * [Reto 11: Secuencia de dos estados en el brillo de los LEDs](#reto-11-secuencia-de-dos-estados-en-el-brillo-en-los-leds)  
+* [Fuentes de números](#fuentes-de-n%C3%BAmeros)  
   * [Reto 12: Recepción serie de números](#reto-12-recepci%C3%B3n-serie-de-n%C3%BAmeros)  
   * [Reto 13: Establecer nivel de brillo desde el PC](#reto-13-establecer-nivel-brillo-desde-pc)  
-* [Fuentes de números](#fuentes-de-n%C3%BAmeros)  
 TODO
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
