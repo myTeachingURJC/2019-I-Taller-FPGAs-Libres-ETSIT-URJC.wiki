@@ -92,6 +92,7 @@ Si no has podido asistir al taller, en estos enlaces encontrarás ejemplos e inf
 
 * [Todos los ejemplos que se han hecho están subidos al repositorio](https://github.com/myTeachingURJC/2019-I-Taller-FPGAs-Libres-ETSIT-URJC/tree/master/wiki/Sesion-2/Retos)  
 * [Tutorial 17: Puertas lógicas: OR](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-4:-Mi-primer-circuito.-Encendiendo-un-led)  
+* [Tutorial 14: Mezclando circuitos: Multiplexor](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-14:-Mezclando-circuitos:-Multiplexor)  
 TODO
 
 ## Notas sobre el taller
