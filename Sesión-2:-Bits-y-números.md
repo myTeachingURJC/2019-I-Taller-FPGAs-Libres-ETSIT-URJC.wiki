@@ -29,6 +29,7 @@
     * Ejercicio 6-2
 * [Buses y números](#buses-y-n%C3%BAmeros)  
   * [Reto 7: Mostrando un número en los LEDs](#reto-7-mostrando-un-n%C3%BAmero-en-los-leds)  
+  * [Reto 8: Mostrando un número k definido con parámetro](#reto-8-mostrando-un-n%C3%BAmero-k-definido-con-par%C3%A1metro)  
 TODO
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
