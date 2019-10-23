@@ -153,7 +153,7 @@ Los circuitos digitales realizan operaciones con números: sumas, restas, compar
 
 ### Reto 16: Detección de un número
 
-* Circuito que pita cuando el número recibido por el puerto serie es uno concreto: por ejemplo el 123
+* Circuito que pita cuando el número recibido por el puerto serie es uno concreto: por ejemplo el 123. El número recibido se saca por los LEDs, para comprobar que funciona bien...
 * Ejercicio 16-1: Modificarlo para pite al recibirlo del potenciómetro, en vez del puerto serie
 
 
