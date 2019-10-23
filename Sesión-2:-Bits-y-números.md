@@ -65,7 +65,18 @@ Los **multiplexores** son componentes **combinacionales importantísimos**. Nos 
 * Usando un mux 2:1 haremos que un LED parpadee a dos velocidades, según el estado del pulsador SW1  
 * (En paralelo dejamos los dos leds alternativos)  
   * **Ejercicio 4-1**: Limpiaparabrisas a dos velocidades: Que el servo se mueve con periodo 2 segundos. Al apretar el pulsador que lo haga al doble: periodo de 1 seg (1 Hz)  
+  * **Ejercicio 4-2**: Hacer sonar el zumbador a 2 frecuencias, que cambian al apretar el pulsador
 
+### Reto 5: Sirena de Policía
+
+* Si en vez de usar el pulsador para hacer un cambio manual del mux, usamos un corazón, el cambio será automático, asignando un tiempo a cada canal  
+* Esto nos permite generar una sirena de 2 tonos
+
+### Reto 6: Sirena activada por pulsador
+
+* Haremos que la sirena sólo suene al apretar el pulsador, usando una pueta AND
+* **Ejercicio 6-1**: Usando un IR, convertir el circuito en una alarma que se activa al detectar la presencia de alguien
+* **Ejercicio 6-2**: Convertir el sistema en un sistema de vigilancia de un objeto. Si alguien lo sustrae, salta la alarma
 
 
 ## Recursos
