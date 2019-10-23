@@ -19,6 +19,10 @@
   * [Reto 2: Barrera de acceso con IR y pulsador](#reto-2-barrera-de-acceso-con-ir-y-pulsador)
     * Ejercicio 2-1
   * [Reto 3: Dos LEDs parpadeando a diferentes frecuencias](#reto-3-dos-leds-parpadeando-a-diferentes-frecuencias)  
+  * [Reto 4: Parpadeo de un LED a dos velocidades: Lento y rápido](#reto-4-parpadeo-de-un-led-a-dos-velocidades-lento-y-r%C3%A1pido)  
+    * Ejercicio 4-1
+    * Ejercicio 4-2
+  * []
 TODO
 * [Multiplexores](#multiplexores)
 * [Recursos](#recursos)
