@@ -173,6 +173,7 @@ Si no has podido asistir al taller, en estos enlaces encontrarás ejemplos e inf
 * [Tutorial 19: Circuitos combinacionales](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-19:-Circuitos-combinacionales)  
 * [Tutorial 20: Buses y números](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-20:-Buses-y-n%C3%BAmeros)  
 * [Tutorial 30: Puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)  
+* [Cuadérno técnico de FPGAs libres 4: Control de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.4:-Control-de-LEDs)  
 TODO
 
 ## Notas sobre el taller
