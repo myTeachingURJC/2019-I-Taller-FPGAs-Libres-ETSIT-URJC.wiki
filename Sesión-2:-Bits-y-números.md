@@ -27,6 +27,7 @@
   * [Reto 6: Sirena activada por pulsador](#reto-6-sirena-activada-por-pulsador)  
     * Ejercicio 6-1
     * Ejercicio 6-2
+* [Buses y números](#buses-y-n%C3%BAmeros)  
 TODO
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
