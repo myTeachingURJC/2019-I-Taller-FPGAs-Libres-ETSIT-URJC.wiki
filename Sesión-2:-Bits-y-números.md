@@ -160,6 +160,7 @@ Los circuitos digitales realizan operaciones con números: sumas, restas, compar
 
 * Cambiamos el código para que pite al recibir el carácter '1' por el puerto serie
 * Ejercicio 17-1: Modificar el programa anterior para que al recibir la tecla '2' se cambie la posición del servo
+* NOTA: En el ejercicio 17-1, si se mueve el servo mientas pita, deja de pitar. Es un circuito combinacional... no recuerda. Ya veremos cómo hacer que SI recuerde
 
 TODO
 
@@ -167,7 +168,6 @@ TODO
 * Sensor de luz
 * Suma
 * Encriptación
-* Sirena on/off desde puerto serie
 
 ## Circuitos combinacionales: Tablas
 
