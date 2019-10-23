@@ -166,12 +166,15 @@ Los circuitos digitales realizan operaciones con números: sumas, restas, compar
 
 * El conversor A/D es de 8 bits: representamos el valor del potenciómetro en 256 niveles
 * Si nos quedamos sólo con los 3 bits de mayor peso, detectamos sólo 8 niveles: el potenciómetro es menos sensible
+* Usamos un separador de bus, para quearnos con los 3 bits de mayor peso
 * Mostrar el nivel en los 3 LEDs de menor peso: 0,1 y 2
 
+### Reto 19: Pitar cuando potenciómetro alcance nivel 4
+
+* Ahora el ruido no afecta tanto: podemos conseguir que suene el zumbador cuando el potenciómetro vale 4 (es el nivel 128)
 
 TODO
 
-* Separadores/agregadores de BUS
 * Sensor de luz
 * Suma
 * Encriptación
