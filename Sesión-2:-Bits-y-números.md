@@ -91,7 +91,7 @@ Los **multiplexores** son componentes **combinacionales importantísimos**. Nos 
 
 En los circuitos digitales trabajamos con **bits**. En vez de usar bits aislados los podemos **agrupar** para formar **números**. Están formados por varios bits, pero los tratamos como un único número. Para transportarlos de una parte del circuito a otra, usamos los BUSES
 
-### Reto 7: Mostrando un número binario en los LEDs
+### Reto 7: Mostrando un número en los LEDs
 
 * Vamos a sacar por los LEDs el número 170 (0xAA en hexadecimal). Este número en binario es 10101010. En vez de trabajar con bits aislados, lo trabamos como un único elemento, que se transporta por un cable de bus
 * Para agrupar los LEDs en un grupo de 8 bits, usamos el prefijo [7:0] al definir el nombre del puerto de salida
