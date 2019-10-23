@@ -42,7 +42,7 @@
   * [Reto 16: Detección de un número](#reto-16-detecci%C3%B3n-de-un-n%C3%BAmero)  
     * Ejercicio 16-1
   * [Reto 17: Pitido controlado desde el teclado del PC](#reto-17-pitido-controlado-desde-el-teclado-del-pc)  
-
+  * [Reto 18: Cuantización del potenciómetro en 8 niveles](#reto-18-cuantizaci%C3%B3n-del-potenci%C3%B3metro-en-8-niveles)  
 TODO
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
