@@ -28,7 +28,7 @@
     * Ejercicio 6-1
     * Ejercicio 6-2
 * [Buses y números](#buses-y-n%C3%BAmeros)  
-  * [Reto 7: Mostrando un número en los LEDs](#reto-7-mostrando-un-n%C3%BAmero-binario-en-los-leds)  
+  * [Reto 7: Mostrando un número en los LEDs](#reto-7-mostrando-un-n%C3%BAmero-en-los-leds)  
 TODO
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
