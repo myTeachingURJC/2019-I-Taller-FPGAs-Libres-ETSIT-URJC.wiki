@@ -28,7 +28,7 @@ Esta es una **sesión interactiva**, en vivo. Iremos haciendo juntos diferentes 
 
 El contenido de esta documentación es sólo el **Guión** que iremos siguiendo
 
-## Puerta OR
+## Biestables RS
 
 ### Reto 1: 
  
