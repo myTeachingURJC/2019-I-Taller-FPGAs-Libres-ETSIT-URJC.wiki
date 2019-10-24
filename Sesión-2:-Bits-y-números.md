@@ -211,6 +211,20 @@ Como reto final de la sesión vamos a hacer un popurrí de cosas aprendidas para
 * En los LEDS 7-4 habrá una secuencia de dos estados, a una frecuencia de 1Hz
 * En los LEDs 0 - 2 se muestra en binario la nota actual
 
+### Frecuencias de las notas
+
+| Nota | Frec (Hz) |
+|------|-----------|
+|  DO  |  523      |
+|  RE  |  587      |
+|  MI  |  659      |
+|  FA  |  698      |
+| SOL  |  784      |
+| LA   |  880      |
+| SI   |  988      |
+ 
+
+
 ## Recursos
 
 Si no has podido asistir al taller, en estos enlaces encontrarás ejemplos e información sobre lo que hemos hecho en esta sesión del taller:
