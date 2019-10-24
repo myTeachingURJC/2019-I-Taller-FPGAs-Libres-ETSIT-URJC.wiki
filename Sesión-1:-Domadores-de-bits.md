@@ -332,6 +332,7 @@ Los bits los combinamos mediante puertas lógicas. Vamos a aprender la primera: 
 * ¿y para qué nos sirve una AND? Pues para hacer que una señal digital PASE O NO PASE según lo que le diga otra señal digital. Es decir, la AND nos permite CONTROLAR Digitalmente el ENCENDIDO de algo. ¡ES UN INTERRUPTOR DIGITAL!
 * Al apretar el botón, la señal de sonido pasa al zumbador. Cuando el botón NO está apretado, NO pasa
 * **Ejercicio 24-1**: Alarma de presencia: Colocar el sensor de IR y hacer que cuando detecte algo, el sistema pite
+* Podemos jugar a los super-mercados: imitando el escáner de la caja :smile: 
 * Este mismo circuito nos sirve como tam-tam electrónico: generar pitidos con las manos :smile: 
 * Pero también nos sirve para poner el spiner.... y "escuchar" la velocidad a la que se mueve...
 * Este también es el principio de funcionamiento de un enconder, que permite conocer la posición y la velocidad de un motor
