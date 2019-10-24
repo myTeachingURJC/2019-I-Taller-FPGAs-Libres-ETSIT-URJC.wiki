@@ -36,6 +36,25 @@ Los biestables **almacenan 1 bit** de información. Puede ser un **dato** o un *
  
 ## TODO
 
+1) Llevar el IR a un led. Es combinacion. ¿Sabrías decir si alguien ha entrado en la sala)
+
+2) Detección de presencia. Usamos un RS para saber si alguien ha entrado
+
+3) Alarma persistente: que salte la alarma cuando se detecte algo... y que siga así hasta su rearme
+
+4) Alarma antirrobo de objeto: Al sustraer se activa la alarma
+
+5) Brrera persistente: con pulsaadores
+
+6) Barrera persistente: Pulsador y cierre automático con IR
+
+7) Apertura de caja fuerte con código de 8 bits
+
+8) Activación/desactivación con teclas de alarma lumínica: "1": alarma on, "2": Alarma off
+
+9) Tecla 1/2: Alarma lumínica. Teclas:3/4: servo oscilando. Teclas 5/6: Alarma acústic
+
+
 
 
 ## Recursos
