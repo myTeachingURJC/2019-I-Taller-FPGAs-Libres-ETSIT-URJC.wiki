@@ -14,7 +14,7 @@
 ## Índice
 
 * [Introducción](#introducci%C3%B3n)
-* TODO
+* [Biestables RS](#biestables-rs)
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
