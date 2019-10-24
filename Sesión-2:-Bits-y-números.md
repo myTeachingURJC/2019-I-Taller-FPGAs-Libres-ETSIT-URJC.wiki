@@ -52,7 +52,7 @@
   * [Reto 19: Pitar cuando potenciómetro alcance nivel 4](#reto-19-pitar-cuando-potenci%C3%B3metro-alcance-nivel-4)
   * [Reto 20: Decodificador de 3 a 8 en LEDs](#reto-20-decodificador-de-3-a-8-en-leds)  
   * [Reto 21: Nivel de luz](#reto-21-nivel-de-luz)  
-* [Reto final de sesión](#reto-final-de-sesi%C3%B3n)
+* [Reto final de sesión](#reto-final-de-sesi%C3%B3n-crazy-sound-box)
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
