@@ -200,9 +200,16 @@ Los circuitos digitales realizan operaciones con números: sumas, restas, compar
 
 * Probar el circuito anterior conectando un sensor de luz en vez del potenciómetro
 
-## Reto Final de Sesión
+## Reto Final de Sesión: Crazy sound box
 
-TODO
+Como reto final de la sesión vamos a hacer un popurrí de cosas aprendidas para jugar con el sonido. Es un circuito capaz de hacer sonar las 7 notas musicasles: del do al si, y tambień silencio (8 en total)
+
+* La nota llega través de un bus de 8 bits de dos fuentes: el puerto serie o el potenciómetro. Un pulsador selecciona esta fuente: 0: Puerto serie, 1-Potenciómetro
+* Los 3 bit de menor peso del dato que llega seleccionan la nota a tocar: 0: Silencio, 1-Do, 2-Re, 3-Mi, 4-FA, 5-Sol, 6-La, 7-Si
+* El sensor de IR habilita/deshabilita el sonido. Cuando no hay objeto delante: sonará la nota correspondiente. Cuando hay objeto bloquea el sonido
+* Si la nota recibida es un RE o un SOL el servo cambia de posición. En el resto de notas permanece en la posición de reposo
+* En los LEDS 7-4 habrá una secuencia de dos estados, a una frecuencia de 1Hz
+* En los LEDs 0 - 2 se muestra en binario la nota actual
 
 ## Recursos
 
