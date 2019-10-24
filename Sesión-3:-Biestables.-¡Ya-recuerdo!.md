@@ -30,8 +30,12 @@ El contenido de esta documentación es sólo el **Guión** que iremos siguiendo
 
 ## Biestables RS
 
+Los biestables **almacenan 1 bit** de información. Puede ser un **dato** o un **flag** para ayudarnos a recordar un evento ocurrido. Precisamente para esta función de **recordar eventos pasados** usamos el **biestable RS**
+
 ### Reto 1: 
  
+## TODO
+
 
 
 ## Recursos
