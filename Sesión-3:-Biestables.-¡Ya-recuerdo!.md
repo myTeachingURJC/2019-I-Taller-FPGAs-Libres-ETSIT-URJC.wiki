@@ -52,12 +52,11 @@ Los biestables **almacenan 1 bit** de información. Puede ser un **dato** o un *
 * Usar el componente Varios/Accesorios/sirena
 * Añadir después el componente Baliza-2
 * Añadir la oscilación de un servo
- 
+* Idea: Bit de ESTADO. Alarma disparado o no. En función de ese bit se activan las salidas
+* **Ejercicio 3-1**: ¿Qué cambios hay que hacer para que se convierta en una alarma detectora de objetos robados? . Al sustrar el objeto, se dispara la alarma
+
+
 ## TODO
-
-3) Alarma persistente: que salte la alarma cuando se detecte algo... y que siga así hasta su rearme
-
-4) Alarma antirrobo de objeto: Al sustraer se activa la alarma
 
 5) Brrera persistente: con pulsaadores
 
