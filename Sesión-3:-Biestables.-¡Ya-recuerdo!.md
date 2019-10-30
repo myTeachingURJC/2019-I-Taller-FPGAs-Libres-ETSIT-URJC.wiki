@@ -114,7 +114,8 @@ Los temporizadores cuentan tiempo. Se activan al recibir un tic. Cuando trancurr
 
 ### Reto 14: Feedback acústico de teclas por puerto serie
 
-TODO
+* Mostrar las teclas recibidos por los LEDs
+* Por cada tecla recibida, emitir un pitido de feedback
 
 ### Contando tics
 
