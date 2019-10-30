@@ -55,7 +55,7 @@ Los biestables **almacenan 1 bit** de información. Puede ser un **dato** o un *
 * Idea: Bit de ESTADO. Alarma disparado o no. En función de ese bit se activan las salidas
 * **Ejercicio 3-1**: ¿Qué cambios hay que hacer para que se convierta en una alarma detectora de objetos robados?. Al sustrar el objeto, se dispara la alarma
 
-### Reto 4: Barrera de acceso activad por pulsadores
+### Reto 4: Barrera de acceso activada por pulsadores
 
 * Con el pulsador SW1 la barrera de acceso se levanta  
 * Con el pulsador SW2 la barrera de acceso se baja  
