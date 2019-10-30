@@ -157,7 +157,7 @@ Los biestables T (o de cambio) son similares a los RS, salvo que sólo tiene una
 
 Los bietables D almacenan un dato. Lo captura cuando se recibe un tic en su entrada load
 
-### Reto 20: Desplazamiento de un LED
+### Reto 20: Desplazamiento de un bit en los LED
 
 
 ## 
