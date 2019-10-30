@@ -80,6 +80,18 @@ Los biestables **almacenan 1 bit** de información. Puede ser un **dato** o un *
 
 ## Tics
 
+* **Tics**: Pulsos de periodo mínimo (igual al del reloj del sistema) que usamos para indicuar CUANDO ha ocurrido un evento
+* Generadores de tics:  Pulsador, IR, Corazón  
+* Para otros periféricos: Detectores de flanco
+
+### Reto 9: Bloque pulsador
+
+* Soluciona los problemas de la meta-estabilidad y los rebotes
+* Salida de estada: Cómo está el pulsador ahora: pulsado/no pulsado
+* Salida de tic: Cuándo se ha pulsado
+
+
+
 ## TODO
 
 ## Recursos
