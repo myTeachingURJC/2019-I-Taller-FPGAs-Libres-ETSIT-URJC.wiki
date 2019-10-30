@@ -6,7 +6,7 @@
 * **Lugar**: L3-104
 * **Horario**: 16h-18h
 * **Actividades**: Practicar. Practicar. Practicar
-* **Icestudio**: 0.5-nightly
+* **Icestudio**: 0.5.1-nightly
 * **Objetivos**: 
   * Biestables RS y notificaciones
   * TODO
