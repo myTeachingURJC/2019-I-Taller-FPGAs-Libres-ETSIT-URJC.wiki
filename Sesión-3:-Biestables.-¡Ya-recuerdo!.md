@@ -119,6 +119,8 @@ Los temporizadores cuentan tiempo. Se activan al recibir un tic. Cuando trancurr
 
 ### Reto 15: Tocando las teclas DO-RE-MI
 
+* Mini órgano electrónico que reproduce las notas Do-Re-Mi al recibir los números 1,2 y 3 en sus dos bits de menor peso del dato recibido (por ello funciona con las teclas 1,2 y 3, entre otras)
+
 ### Contando tics
 
 
