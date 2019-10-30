@@ -32,13 +32,25 @@ El contenido de esta documentación es sólo el **Guión** que iremos siguiendo
 
 Los biestables **almacenan 1 bit** de información. Puede ser un **dato** o un **flag** para ayudarnos a recordar un evento ocurrido. Precisamente para esta función de **recordar eventos pasados** usamos el **biestable RS**
 
-### Reto 1: 
+### Reto 1: Detección de presencia con IR
+
+* En la entrada de una sala, colocamos un sensor de presencia. Conectamos un IR directamente a un LED
+* Es un circuito combinacional: me informa de lo que está pasando ahora. Podmeos sabe si hay una persona entrando en la sala ahora...
+* Pero si el LED está apagado... y no hemos estado mirándolo todo el tiempo... ¿Podríamos saber si alguien ha entrado en la sala?
+* Sólo puedes hacer afirmaciones sobre el presente: en este momento NO hay nadie entrando en la sala
+
+### Reto 2: Detectar si alguien ha entrado en la sala
+
+* ¿Cómo podemos saber si alguien YA ha entrado en la sala?
+* Colocamos un biestable RS
+* Si alguien entra en la sala... lo recuerda
+* Para que deje de recordar apretamos el pulsador sw1 (reset)
+
+### Reto 3: Alarma persistente de presencia
+
+* Si se detecta un introso, la alarma se dispara. Se queda sonando hasta que se rearme la alarma
  
 ## TODO
-
-1) Llevar el IR a un led. Es combinacion. ¿Sabrías decir si alguien ha entrado en la sala)
-
-2) Detección de presencia. Usamos un RS para saber si alguien ha entrado
 
 3) Alarma persistente: que salte la alarma cuando se detecte algo... y que siga así hasta su rearme
 
