@@ -120,6 +120,15 @@ Los temporizadores cuentan tiempo. Se activan al recibir un tic. Cuando trancurr
 ### Contando tics
 
 
+* Ejemplo ruleta
+
+* Contando vueltas spiner
+
+### Biestables de cambio
+
+### Biestables D
+
+
 
 ## 
 
