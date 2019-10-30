@@ -49,6 +49,9 @@ Los biestables **almacenan 1 bit** de información. Puede ser un **dato** o un *
 ### Reto 3: Alarma persistente de presencia
 
 * Si se detecta un introso, la alarma se dispara. Se queda sonando hasta que se rearme la alarma
+* Usar el componente Varios/Accesorios/sirena
+* Añadir después el componente Baliza-2
+* Añadir la oscilación de un servo
  
 ## TODO
 
