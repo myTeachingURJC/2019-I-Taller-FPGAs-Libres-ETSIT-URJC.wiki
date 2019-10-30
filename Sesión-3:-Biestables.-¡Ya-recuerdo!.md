@@ -130,8 +130,9 @@ Cada vez que ocurre un evento, se emite un "tic". Con los contadores podemos con
 
 * Juego del supermercado. El Sensor IR se usa para escanear objetos. Cada vez que se escanea uno, se incrementa un contador de 4 bits, que se muestra por los LEDs. Podemos ver la cuenta en binario
 
+### Reto 17: Ruleta de 8 posiciones
 
-* Ejemplo ruleta
+
 
 * Contando vueltas spiner
 
