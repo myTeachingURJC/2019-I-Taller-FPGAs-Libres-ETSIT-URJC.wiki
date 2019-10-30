@@ -17,6 +17,7 @@
 * [Biestables RS](#biestables-rs)
 * [Tics](#tics)
 * [Temporizadores](#temporizadores)
+* [Contando tics](#contando-tics)
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
