@@ -69,17 +69,15 @@ Los biestables **almacenan 1 bit** de información. Puede ser un **dato** o un *
 * Para cerrarla hay que enviar un código incorrecto y apretar el botón de rearme
 
 ### Reto 7: Control de Alarma con las teclas '1' (on) y '2' (off)
+* Al apretar la tecla  '1', la alarma lumínica (baliza) se activa. Con la tecla '2' se apaga
+
+### Ret9 8: Control de 3 elementos: Baliza, Alarma, Servo
+
+* Con las teclas '1' y '2' se activa/desactiva la Baliza
+* Con las teclas 'q' y 'w' se activa/desactiva la alarma
+* Con las teclas 'a' y 's' se activa/desactiva la oscilación del servo (a 1Hz)
 
 ## TODO
-
-
-
-8) Activación/desactivación con teclas de alarma lumínica: "1": alarma on, "2": Alarma off
-
-9) Tecla 1/2: Alarma lumínica. Teclas:3/4: servo oscilando. Teclas 5/6: Alarma acústic
-
-
-
 
 ## Recursos
 
