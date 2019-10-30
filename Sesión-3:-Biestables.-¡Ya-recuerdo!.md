@@ -60,13 +60,15 @@ Los biestables **almacenan 1 bit** de información. Puede ser un **dato** o un *
 * Con el pulsador SW1 la barrera de acceso se levanta  
 * Con el pulsador SW2 la barrera de acceso se baja  
 
-### Reto 4: Barrera de acceso activada por pulsadores
+### Reto 5: Barrera de acceso controlada por botón e IR
 * Cambiar SW2 por un sensor de IR. Se baja la barrera automáticamente cuando el coche ha entrado en el recinto
 
 ### Reto 6: Apertura de caja fuerte con código de 8 bits
 
 * El número (de 8 bits) recibido por el puerto serie se usa para abrir una caja fuerte (servo)
 * Para cerrarla hay que enviar un código incorrecto y apretar el botón de rearme
+
+### Reto 7: Control de Alarma con las teclas '1' (on) y '2' (off)
 
 ## TODO
 
