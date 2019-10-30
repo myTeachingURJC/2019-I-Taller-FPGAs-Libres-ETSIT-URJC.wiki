@@ -124,6 +124,12 @@ Los temporizadores cuentan tiempo. Se activan al recibir un tic. Cuando trancurr
 
 ## Contando tics
 
+Cada vez que ocurre un evento, se emite un "tic". Con los contadores podemos contador la cantidad de tics que se producen
+
+### Reto 16: Supermercado: contando los productos escaneados
+
+* Juego del supermercado. El Sensor IR se usa para escanear objetos. Cada vez que se escanea uno, se incrementa un contador de 4 bits, que se muestra por los LEDs. Podemos ver la cuenta en binario
+
 
 * Ejemplo ruleta
 
