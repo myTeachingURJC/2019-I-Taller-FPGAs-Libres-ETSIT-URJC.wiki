@@ -132,6 +132,13 @@ Cada vez que ocurre un evento, se emite un "tic". Con los contadores podemos con
 
 ### Reto 17: Ruleta de 8 posiciones
 
+* Al tirar el spiner (ruleta) se mueve el LED. El LED encendido puede caer en cualquiera de los bits: 0 - 7
+* ¡Hagan sus apuestas! :smile: 
+
+### Reto 18: Contador de vueltas del spiner
+
+* El spiner tiene 3 brazos... hay que contar 3 para saber que ha dado una vuelta completa
+* 2 contadores encadenados
 
 
 * Contando vueltas spiner
