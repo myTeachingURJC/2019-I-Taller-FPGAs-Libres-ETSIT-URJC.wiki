@@ -145,6 +145,10 @@ Cada vez que ocurre un evento, se emite un "tic". Con los contadores podemos con
 
 ### Biestables de cambio
 
+### Reto 19: LED encendido/apagado con un único pulsador
+
+* Conectar el pulsador a un biestable de cambio (biestble T), que controla un LED 
+
 ### Biestables D
 
 
