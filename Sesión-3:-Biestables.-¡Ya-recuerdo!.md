@@ -117,6 +117,8 @@ Los temporizadores cuentan tiempo. Se activan al recibir un tic. Cuando trancurr
 * Mostrar las teclas recibidos por los LEDs
 * Por cada tecla recibida, emitir un pitido de feedback (20ms)
 
+### Reto 15: Tocando las teclas DO-RE-MI
+
 ### Contando tics
 
 
