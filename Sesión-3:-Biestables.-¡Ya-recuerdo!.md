@@ -107,7 +107,7 @@ Los temporizadores cuentan tiempo. Se activan al recibir un tic. Cuando trancurr
 
 * Emitir pitidos de 100ms cada vez que se aprieta el pulsador o se activa el sensor de IR
 
-### Reto 13: Led pulsando con sonido
+### Reto 13: Led pulsante con sonido
 
 * Sonido como el de los hospitales, que se muestre por un led también
 * Corazón de tics + temporizador
