@@ -162,7 +162,10 @@ Los bietables D almacenan un dato. Lo captura cuando se recibe un tic en su entr
 
 * El bit pasa de un biestable a otro cada vez que se aprieta el pulsador
 
-## TODO
+### Reto 22: Bit en bucle
+
+* El bit pasa de un biestable a otro. Cuando llega al final vuelve al comienzo
+* Usamos un corazon de tics para que el desplazamiento sea automático
 
 ## Recursos
 
