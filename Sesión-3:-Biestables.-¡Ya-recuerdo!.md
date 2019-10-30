@@ -90,6 +90,9 @@ Los biestables **almacenan 1 bit** de información. Puede ser un **dato** o un *
 * Salida de estada: Cómo está el pulsador ahora: pulsado/no pulsado
 * Salida de tic: Cuándo se ha pulsado
 
+## Temporizadores
+
+
 
 
 ## TODO
