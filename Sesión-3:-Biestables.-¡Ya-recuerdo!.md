@@ -99,7 +99,13 @@ Los temporizadores cuentan tiempo. Se activan al recibir un tic. Cuando trancurr
 
 * Al apretar el pulsador se enciende el LED durante 3 segundos y luego se apaga automáticamente
 
+### Reto 11: Pitidos cortos con pulsador
 
+* Emitir un putidio de 100ms cada vez que se aprieta el pulsador
+
+### Reto 12: Pitidos cortos con IR y pulsador
+
+* Emitir pitidos de 100ms cada vez que se aprieta el pulsador o se activa el sensor de IR
 
 ## TODO
 
