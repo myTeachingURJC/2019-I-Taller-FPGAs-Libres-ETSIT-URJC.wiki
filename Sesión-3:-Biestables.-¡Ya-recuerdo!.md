@@ -140,9 +140,6 @@ Cada vez que ocurre un evento, se emite un "tic". Con los contadores podemos con
 * El spiner tiene 3 brazos... hay que contar 3 para saber que ha dado una vuelta completa
 * 2 contadores encadenados
 
-
-* Contando vueltas spiner
-
 ### Biestables de cambio
 
 Los biestables T (o de cambio) son similares a los RS, salvo que sólo tiene una entrada. El primer tic que llega lo enciende, el segundo lo apaga. Con cada tic cambia de estado
@@ -157,10 +154,13 @@ Los biestables T (o de cambio) son similares a los RS, salvo que sólo tiene una
 
 Los bietables D almacenan un dato. Lo captura cuando se recibe un tic en su entrada load
 
-### Reto 20: Desplazamiento de un bit en los LED
+### Reto 20: Captura de un bit
 
+* Ejemplo "hola mundo" de manejo del biestable D: captura de un bit
 
-## 
+### Reto 21: Desplazamiento de un bit por los LEDs
+
+* El bit pasa de un biestable a otro cada vez que se aprieta el pulsador
 
 ## TODO
 
