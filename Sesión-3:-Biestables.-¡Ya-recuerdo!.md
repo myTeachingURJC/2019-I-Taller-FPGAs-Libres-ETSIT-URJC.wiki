@@ -45,6 +45,7 @@
 * [Biestables de cambio](#biestables-de-cambio)  
   * [Reto 19: Encendido/apagado con un único pulsador](#reto-19-led-encendidoapagado-con-un-%C3%BAnico-pulsador)  
 * [Biestable D](#biestables-d)  
+  * [Reto 20: Captura de un bit](#reto-20-captura-de-un-bit)  
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
