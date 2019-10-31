@@ -33,6 +33,7 @@
   * [Reto 9-BIS: LED TROLL](#reto-9-bis-led-que-nos-trolea) :trollface: 
 * [Temporizadores](#temporizadores)
   * [Reto 10: Encender un LED durante 3 segundos](#reto-10-encender-un-led-durante-3-segundos)  
+  * [Reto 11: Pitidos cortos con pulsador](#reto-11-pitidos-cortos-con-pulsador)  
 * [Contando tics](#contando-tics)
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
