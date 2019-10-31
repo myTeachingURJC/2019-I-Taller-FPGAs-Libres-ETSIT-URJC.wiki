@@ -107,6 +107,11 @@ Los biestables **almacenan 1 bit** de información. Puede ser un **dato** o un *
 * Salida de estada: Cómo está el pulsador ahora: pulsado/no pulsado
 * Salida de tic: Cuándo se ha pulsado
 
+### Reto 9-BIS: LED que nos trolea
+* Usar un biestable RS. En su entrada set conectamos un corazón de tics de 2000ms
+* El Pulsador se conecta a reset
+* Con el pulsador apagamos el led, pero en un intervalo de 0-2seg se volverá a encender... :trollface: 
+
 ## Temporizadores
 
 Los temporizadores **cuentan tiempo**. Se activan al recibir un **tic**. Cuando trancurre el tiempo producen un tic de finalización. Tiene una salida que indica su estado: Activos o no
@@ -114,7 +119,6 @@ Los temporizadores **cuentan tiempo**. Se activan al recibir un **tic**. Cuando 
 ### Reto 10: Encender un LED durante 3 segundos
 
 * Al apretar el pulsador se enciende el LED durante 3 segundos y luego se apaga automáticamente
-* **MODIFICACIÓN**: LED TROLL: El led está encendido. Al apretar el pulsador se apaga, pero al cabe del tiempo se vuelve a encender :trollface: 
 
 ### Reto 11: Pitidos cortos con pulsador
 
