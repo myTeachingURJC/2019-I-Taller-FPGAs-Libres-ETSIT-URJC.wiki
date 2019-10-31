@@ -37,6 +37,7 @@
   * [Reto 12: Pitidos cortos con IR y pulsador](#reto-12-pitidos-cortos-con-ir-y-pulsador)  
   * [Reto 13: LED pulsante con sonido](#reto-13-led-pulsante-con-sonido)  
   * [Reto 14: Feedback acústico de teclas por puerto serie](#reto-14-feedback-ac%C3%BAstico-de-teclas-por-puerto-serie)  
+  * [Reto 15: Tocando las notas DO-RE-MI con teclas](#reto-15-tocando-las-teclas-do-re-mi)
 * [Contando tics](#contando-tics)
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
@@ -143,7 +144,7 @@ Los temporizadores **cuentan tiempo**. Se activan al recibir un **tic**. Cuando 
 * Mostrar las teclas recibidos por los LEDs
 * Por cada tecla recibida, emitir un pitido de feedback (20ms)
 
-### Reto 15: Tocando las teclas DO-RE-MI
+### Reto 15: Tocando las notas DO-RE-MI con teclas
 
 * Mini órgano electrónico que reproduce las notas Do-Re-Mi al recibir los números 1,2 y 3 en sus dos bits de menor peso del dato recibido (por ello funciona con las teclas 1,2 y 3, entre otras)
 
