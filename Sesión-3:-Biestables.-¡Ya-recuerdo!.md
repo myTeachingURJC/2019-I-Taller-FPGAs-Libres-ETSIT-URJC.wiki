@@ -19,6 +19,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Biestables RS](#biestables-rs)
+  * [Reto-01: Detección de presencia con IR](#reto-1-detecci%C3%B3n-de-presencia-con-ir)
 * [Tics](#tics)
 * [Temporizadores](#temporizadores)
 * [Contando tics](#contando-tics)
