@@ -95,7 +95,7 @@ Los biestables **almacenan 1 bit** de información. Puede ser un **dato** o un *
 
 ## Tics
 
-* **Tics**: Pulsos de periodo mínimo (igual al del reloj del sistema) que usamos para indicuar CUANDO ha ocurrido un evento
+* **Tics**: Pulsos de periodo mínimo (igual al del reloj del sistema) que usamos para indicuar **CUANDO** ha ocurrido un evento
 * Generadores de tics:  Pulsador, IR, Corazón, Puerto serie...  
 * Para otros periféricos: Detectores de flanco
 
