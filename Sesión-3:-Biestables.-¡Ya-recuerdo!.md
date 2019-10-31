@@ -42,6 +42,7 @@
   * [Reto 16: Supermercado: Contando los productos escaneados](#reto-16-supermercado-contando-los-productos-escaneados)  
   * [Reto 17: Ruleta de 8 posiciones](#reto-17-ruleta-de-8-posiciones)  
   * [Reto 18: Contador de vueltas del spiner](#reto-18-contador-de-vueltas-del-spiner)  
+* [Biestables de cambio](#biestables-de-cambio)  
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
