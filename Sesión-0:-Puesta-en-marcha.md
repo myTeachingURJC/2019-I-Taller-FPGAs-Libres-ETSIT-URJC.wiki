@@ -28,8 +28,8 @@
 
 ## Listado de inscritos al taller
 
-| Num | Nombre | Placa | Servo | IR | Zumb. | Pot | LDR | Recogida | S0 | S1 | S2 | S3 |
-|-----|--------|-------|-------|----|----------|-----|-----|-------|----|----|----|----|
+| Num | Nombre | Placa | Servo | IR | Zumb. | Pot | LDR | Recogida |
+|-----|--------|-------|-------|----|----------|-----|-----|-------|
 | 1   | Javier De La Canóniga Carbajo | :heavy_check_mark: |:heavy_check_mark:  | :heavy_check_mark:|:heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark: |  | 
 | 2   | Nacho Cruz de la Haza | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark:|:heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark: |  | 
 | 3   | Sergio Valenzuela Velasco | :heavy_check_mark: | :heavy_check_mark:|:heavy_check_mark: |:heavy_check_mark: | |  |  | 
