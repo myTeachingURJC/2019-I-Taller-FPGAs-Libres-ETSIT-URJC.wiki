@@ -172,7 +172,7 @@ Cada vez que ocurre un evento, se emite un "tic". Con los contadores podemos con
 
 ## Biestables de cambio
 
-Los biestables T (o de cambio) son similares a los RS, salvo que sólo tiene una entrada. El primer tic que llega lo enciende, el segundo lo apaga. Con cada tic cambia de estado
+Los **biestables T** (o de cambio) son similares a los RS, salvo que sólo tiene **una entrada**. El primer tic que llega lo enciende, el segundo lo apaga. Con cada tic **cambia de estado**
 
 ### Reto 19: LED encendido/apagado con un único pulsador
 
