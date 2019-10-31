@@ -19,7 +19,8 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Biestables RS](#biestables-rs)
-  * [Reto-01: Detección de presencia con IR](#reto-1-detecci%C3%B3n-de-presencia-con-ir)
+  * [Reto-01: Detección de presencia con IR](#reto-1-detecci%C3%B3n-de-presencia-con-ir)  
+  * [Reto-02: Detectar si alguien ha entrado en la sala](#reto-2-detectar-si-alguien-ha-entrado-en-la-sala)  
 * [Tics](#tics)
 * [Temporizadores](#temporizadores)
 * [Contando tics](#contando-tics)
