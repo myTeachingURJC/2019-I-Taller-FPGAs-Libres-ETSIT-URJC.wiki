@@ -31,6 +31,7 @@
 * [Tics](#tics)
   * [Reto 9: Bloque pulsador](#reto-9-bloque-pulsador)  
 * [Temporizadores](#temporizadores)
+  * [Reto 10: Encender un LED durante 3 segundos](#reto-10-encender-un-led-durante-3-segundos)  
 * [Contando tics](#contando-tics)
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
