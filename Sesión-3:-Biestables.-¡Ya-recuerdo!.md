@@ -24,6 +24,7 @@
   * [Reto-03: Alarma persistente de presencia](#reto-3-alarma-persistente-de-presencia)  
     * Ejercicio 3-1
   * [Reto-04: Barrera de acceso activada por pulsadores](#reto-4-barrera-de-acceso-activada-por-pulsadores)  
+  * [Reto-05: Barrera de acceso controalda por Botón e IR](#reto-5-barrera-de-acceso-controlada-por-bot%C3%B3n-e-ir)  
 * [Tics](#tics)
 * [Temporizadores](#temporizadores)
 * [Contando tics](#contando-tics)
