@@ -35,6 +35,7 @@
   * [Reto 10: Encender un LED durante 3 segundos](#reto-10-encender-un-led-durante-3-segundos)  
   * [Reto 11: Pitidos cortos con pulsador](#reto-11-pitidos-cortos-con-pulsador)  
   * [Reto 12: Pitidos cortos con IR y pulsador](#reto-12-pitidos-cortos-con-ir-y-pulsador)  
+  * [Reto 13: LED pulsante con sonido](#reto-13-led-pulsante-con-sonido)  
 * [Contando tics](#contando-tics)
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
