@@ -32,7 +32,7 @@
 |-----|--------|-------|-------|----|----------|-----|-----|-------|
 | 1   | Javier De La Canóniga Carbajo | :heavy_check_mark: |:heavy_check_mark:  | :heavy_check_mark:|:heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark: |  | 
 | 2   | Nacho Cruz de la Haza | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark:|:heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark: |  | 
-| 3   | Sergio Valenzuela Velasco | :heavy_check_mark: | :heavy_check_mark:|:heavy_check_mark: |:heavy_check_mark: | |  |  | 
+| 3   | Sergio Valenzuela Velasco | :heavy_check_mark: | :heavy_check_mark:|:heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark:  | :heavy_check_mark: | 
 | 4   | Fernando González Ramos | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark:|:heavy_check_mark: | :heavy_check_mark: |  | 
 | 5   | Vidal	Perez Bohoyo  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark:  |  | 
 | 6   | Iván	López Broceño | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark:| |:heavy_check_mark:  |  | 
