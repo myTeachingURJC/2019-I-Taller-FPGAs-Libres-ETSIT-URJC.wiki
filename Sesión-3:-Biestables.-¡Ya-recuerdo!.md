@@ -47,6 +47,7 @@
 * [Biestable D](#biestables-d)  
   * [Reto 20: Captura de un bit](#reto-20-captura-de-un-bit)  
   * [Reto 21: Desplazamiento de un bit por los LEDs](#reto-21-desplazamiento-de-un-bit-por-los-leds)  
+  * [Reto 22: Bit en bucle](#reto-22-bit-en-bucle)  
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
