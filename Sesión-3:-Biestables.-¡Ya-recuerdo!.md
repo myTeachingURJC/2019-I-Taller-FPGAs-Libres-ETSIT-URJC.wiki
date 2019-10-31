@@ -23,6 +23,7 @@
   * [Reto-02: Detectar si alguien ha entrado en la sala](#reto-2-detectar-si-alguien-ha-entrado-en-la-sala)  
   * [Reto-03: Alarma persistente de presencia](#reto-3-alarma-persistente-de-presencia)  
     * Ejercicio 3-1
+  * [Reto-04: Barrera de acceso activada por pulsadores](#reto-4-barrera-de-acceso-activada-por-pulsadores)  
 * [Tics](#tics)
 * [Temporizadores](#temporizadores)
 * [Contando tics](#contando-tics)
