@@ -27,6 +27,7 @@
   * [Reto-05: Barrera de acceso controalda por Botón e IR](#reto-5-barrera-de-acceso-controlada-por-bot%C3%B3n-e-ir)  
   * [Reto-06: Apertura de caja fuerte con código de 8 bits](#reto-6-apertura-de-caja-fuerte-con-c%C3%B3digo-de-8-bits) 
   * [Reto-07: Control de alarma con las teclas 1 (on) y 2 (off)](#reto-7-control-de-alarma-con-las-teclas-1-on-y-2-off)   
+  * [Reto 8: Control de 3 elementos: Baliza, Alarma, servo](#reto-8-control-de-3-elementos-baliza-alarma-servo)  
 * [Tics](#tics)
 * [Temporizadores](#temporizadores)
 * [Contando tics](#contando-tics)
