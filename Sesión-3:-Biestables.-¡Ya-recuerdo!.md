@@ -40,6 +40,7 @@
   * [Reto 15: Tocando las notas DO-RE-MI con teclas](#reto-15-tocando-las-notas-do-re-mi-con-teclas)  
 * [Contando tics](#contando-tics)
   * [Reto 16: Supermercado: Contando los productos escaneados](#reto-16-supermercado-contando-los-productos-escaneados)  
+  * [Reto 17: Ruleta de 8 posiciones](#reto-17-ruleta-de-8-posiciones)  
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
