@@ -46,6 +46,7 @@
   * [Reto 19: Encendido/apagado con un único pulsador](#reto-19-led-encendidoapagado-con-un-%C3%BAnico-pulsador)  
 * [Biestable D](#biestables-d)  
   * [Reto 20: Captura de un bit](#reto-20-captura-de-un-bit)  
+  * [Reto 21: Desplazamiento de un bit por los LEDs](#reto-21-desplazamiento-de-un-bit-por-los-leds)  
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
