@@ -124,7 +124,7 @@ Los temporizadores **cuentan tiempo**. Se activan al recibir un **tic**. Cuando 
 
 ### Reto 11: Pitidos cortos con pulsador
 
-* Emitir un putidio de 100ms cada vez que se aprieta el pulsador
+* Emitir un pitidio de 100ms cada vez que se aprieta el pulsador
 
 ### Reto 12: Pitidos cortos con IR y pulsador
 
