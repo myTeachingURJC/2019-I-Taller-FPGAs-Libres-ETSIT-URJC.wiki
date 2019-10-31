@@ -8,8 +8,12 @@
 * **Actividades**: Practicar. Practicar. Practicar
 * **Icestudio**: 0.5.1-nightly
 * **Objetivos**: 
-  * Biestables RS y notificaciones
-  * TODO
+  * Comprender la aplicación de los Biestables RS: notificaciones
+  * ¿Cuándo ocurren los eventos?: Tics
+  * Aprender a usar los temporizadores
+  * Contar eventos: contadores
+  * Uso de los biestables T
+  * Capturando bits: Biestables D
    
 ## Índice
 
