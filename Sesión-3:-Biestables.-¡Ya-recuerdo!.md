@@ -22,6 +22,7 @@
   * [Reto-01: Detección de presencia con IR](#reto-1-detecci%C3%B3n-de-presencia-con-ir)  
   * [Reto-02: Detectar si alguien ha entrado en la sala](#reto-2-detectar-si-alguien-ha-entrado-en-la-sala)  
   * [Reto-03: Alarma persistente de presencia](#reto-3-alarma-persistente-de-presencia)  
+    * Ejercicio 3-1
 * [Tics](#tics)
 * [Temporizadores](#temporizadores)
 * [Contando tics](#contando-tics)
