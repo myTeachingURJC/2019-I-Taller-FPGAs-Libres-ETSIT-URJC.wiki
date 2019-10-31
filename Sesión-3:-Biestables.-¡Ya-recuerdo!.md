@@ -44,6 +44,7 @@
   * [Reto 18: Contador de vueltas del spiner](#reto-18-contador-de-vueltas-del-spiner)  
 * [Biestables de cambio](#biestables-de-cambio)  
   * [Reto 19: Encendido/apagado con un único pulsador](#reto-19-led-encendidoapagado-con-un-%C3%BAnico-pulsador)  
+* [Biestable D](#biestables-d)  
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
 * [Autor](#autor)
