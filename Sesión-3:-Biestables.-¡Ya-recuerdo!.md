@@ -29,6 +29,7 @@
   * [Reto-07: Control de alarma con las teclas 1 (on) y 2 (off)](#reto-7-control-de-alarma-con-las-teclas-1-on-y-2-off)   
   * [Reto 8: Control de 3 elementos: Baliza, Alarma, servo](#reto-8-control-de-3-elementos-baliza-alarma-servo)  
 * [Tics](#tics)
+  * [Reto 9: Bloque pulsador](#reto-9-bloque-pulsador)  
 * [Temporizadores](#temporizadores)
 * [Contando tics](#contando-tics)
 * [Recursos](#recursos)
