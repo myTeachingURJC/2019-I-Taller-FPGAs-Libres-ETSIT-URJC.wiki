@@ -30,6 +30,7 @@
   * [Reto 8: Control de 3 elementos: Baliza, Alarma, servo](#reto-8-control-de-3-elementos-baliza-alarma-servo)  
 * [Tics](#tics)
   * [Reto 9: Bloque pulsador](#reto-9-bloque-pulsador)  
+  * [Reto 9-BIS: LED TROLL](#reto-9-bis-led-que-nos-trolea) :trollface: 
 * [Temporizadores](#temporizadores)
   * [Reto 10: Encender un LED durante 3 segundos](#reto-10-encender-un-led-durante-3-segundos)  
 * [Contando tics](#contando-tics)
