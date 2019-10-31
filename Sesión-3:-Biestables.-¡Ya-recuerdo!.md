@@ -37,7 +37,7 @@
   * [Reto 12: Pitidos cortos con IR y pulsador](#reto-12-pitidos-cortos-con-ir-y-pulsador)  
   * [Reto 13: LED pulsante con sonido](#reto-13-led-pulsante-con-sonido)  
   * [Reto 14: Feedback acústico de teclas por puerto serie](#reto-14-feedback-ac%C3%BAstico-de-teclas-por-puerto-serie)  
-  * [Reto 15: Tocando las notas DO-RE-MI con teclas](#reto-15-tocando-las-teclas-do-re-mi)
+  * [Reto 15: Tocando las notas DO-RE-MI con teclas](#reto-15-tocando-las-notas-do-re-mi-con-teclas)  
 * [Contando tics](#contando-tics)
 * [Recursos](#recursos)
 * [Notas sobre el taller](#notas-sobre-el-taller)
