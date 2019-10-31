@@ -2,7 +2,7 @@
 
 ## Ficha
 
-* **Fecha**: 31-oct-2019
+* **Fecha**: 31-oct-2019 :skull:
 * **Lugar**: L3-104
 * **Horario**: 16h-18h
 * **Actividades**: Practicar. Practicar. Practicar
