@@ -108,7 +108,7 @@ Los biestables **almacenan 1 bit** de información. Puede ser un **dato** o un *
 
 ## Temporizadores
 
-Los temporizadores cuentan tiempo. Se activan al recibir un tic. Cuando trancurre el tiempo producen un tic de finalización. Tiene una salida que indica su estado: Activos o no
+Los temporizadores **cuentan tiempo**. Se activan al recibir un **tic**. Cuando trancurre el tiempo producen un tic de finalización. Tiene una salida que indica su estado: Activos o no
 
 ### Reto 10: Encender un LED durante 3 segundos
 
