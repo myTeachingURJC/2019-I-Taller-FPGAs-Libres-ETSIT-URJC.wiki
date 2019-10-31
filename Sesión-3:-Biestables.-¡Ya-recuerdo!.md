@@ -114,6 +114,7 @@ Los temporizadores **cuentan tiempo**. Se activan al recibir un **tic**. Cuando 
 ### Reto 10: Encender un LED durante 3 segundos
 
 * Al apretar el pulsador se enciende el LED durante 3 segundos y luego se apaga automáticamente
+* **MODIFICACIÓN**: LED TROLL: El led está encendido. Al apretar el pulsador se apaga, pero al cabe del tiempo se vuelve a encender :trollface: 
 
 ### Reto 11: Pitidos cortos con pulsador
 
